@@ -1,4 +1,20 @@
+# Pacotes e temporários
 *.zip
 *.rar
 .DS_Store
 Thumbs.db
+
+# Assets originais do BeamNG.drive — cópia de estudo local, nunca versionar
+# (conteúdo do jogo, protegido por direitos autorais; infla o repositório)
+*.dae
+*.dds
+*.png
+*.jpg
+*.jpeg
+*.pc
+assets/
+vehicles/covet/vehicles/
+
+# Arquivos de trabalho do Blender
+*.blend1
+*.blend2
