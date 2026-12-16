@@ -1,0 +1,56 @@
+{
+"covet_shiftlight_single": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Shift Light Single",
+        "value":210,
+    },
+    "slotType" : "covet_shiftlight",
+    "controller": [
+        ["fileName"],
+        ["shiftLights"],
+    ],
+    "shiftLights": {
+        "engineName":"mainEngine",
+        "maxEngineRPMOffset": 400,
+        "rpmRange": 1000,
+        "outputElectrics": ["led"],
+        "flashingOutputElectrics": ["led"],
+    },
+    "glowMap":{
+        "shiftlight_single_l0":    {"simpleFunction":{"led":1}, "off":"shiftlight_off", "on":"shiftlight_single_on"},
+    },
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["shiftlight", ["covet_dash"],[],{"pos":{"x":0.5897,"y":-0.48,"z":1.04},"rot":{"x":12.1,"y":-6,"z":33}}],
+        ["shiftlight_light", ["covet_dash"],[],{"pos":{"x":0.5897,"y":-0.48,"z":1.04},"rot":{"x":12.1,"y":-6,"z":33}}],
+    ],
+},
+"covet_shiftlight_single_rhd": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Shift Light Single",
+        "value":210,
+    },
+    "slotType" : "covet_shiftlight_rhd",
+    "controller": [
+        ["fileName"],
+        ["shiftLights"],
+    ],
+    "shiftLights": {
+        "engineName":"mainEngine",
+        "maxEngineRPMOffset": 400,
+        "rpmRange": 1000,
+        "outputElectrics": ["led"],
+        "flashingOutputElectrics": ["led"],
+    },
+    "glowMap":{
+        "shiftlight_single_l0":    {"simpleFunction":{"led":1}, "off":"shiftlight_off", "on":"shiftlight_single_on"},
+    },
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["shiftlight", ["covet_dash"],[],{"pos":{"x":-0.5897,"y":-0.48,"z":1.04},"rot":{"x":12.1,"y":-6,"z":-33}}],
+        ["shiftlight_light", ["covet_dash"],[],{"pos":{"x":-0.5897,"y":-0.48,"z":1.04},"rot":{"x":12.1,"y":-6,"z":-33}}],
+    ],
+},
+}

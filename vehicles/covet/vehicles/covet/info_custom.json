@@ -1,0 +1,96 @@
+{
+  "0-100 km/h":7.1,
+  "0-100 mph":14.1,
+  "0-120 mph":22.2,
+  "0-200 km/h":21,
+  "0-60 mph":6.9,
+  "100-0 km/h":36.2,
+  "100-200 km/h":13.8,
+  "60-0 mph":109.9,
+  "60-100 mph":7.1,
+  "60-120 mph":15.8,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.86,
+      -0.202
+    ],
+    [
+      1.23,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.087,
+  "Config Type":"Custom",
+  "Configuration":"vehiclesData.bx.street_tuned_M.Configuration",
+  "Description":"vehiclesData.covet.custom.Description",
+  "Drag Times":{
+    "time_0_60":5.0255000572652,
+    "time_1000":11.369500147179,
+    "time_1_4":13.387000178918,
+    "time_1_8":8.9195001106709,
+    "time_330":5.9370000679046,
+    "time_60":2.0820000115782,
+    "velAt_1_4":50.56336275184,
+    "velAt_1_8":39.083794185409
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"Turbo + N2O",
+  "Off-Road Score":21,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "N2O":true,
+      "turbocharger":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":9.8522193981855
+    },
+    "performanceIndex":68.627459556426,
+    "power":{
+      "propulsionPowerCombined":230677.75738121
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":5.0255000572652,
+    "time_1000":11.369500147179,
+    "time_1_4":13.387000178918,
+    "time_1_8":8.9195001106709,
+    "time_330":5.9370000679046,
+    "time_60":2.0820000115782,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"High Performance",
+      "minPI":66,
+      "name":"A"
+    },
+    "velAt_1_4":50.56336275184,
+    "velAt_1_8":39.083794185409,
+    "weight":1220.6568603516
+  },
+  "Population":70,
+  "Power":311,
+  "PowerPeakRPM":"6650 - 7500",
+  "Propulsion":"ICE",
+  "Top Speed":71.953407484441,
+  "Torque":340,
+  "TorquePeakRPM":"5050 - 6600",
+  "Transmission":"Manual",
+  "Value":42000,
+  "Weight":1106,
+  "Weight/Power":3.556270096463,
+  "defaultPaintName1":"Solar Yellow",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

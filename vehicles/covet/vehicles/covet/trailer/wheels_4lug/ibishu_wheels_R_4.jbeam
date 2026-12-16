@@ -1,0 +1,1671 @@
+{
+"steelwheel_10a_13x5.5_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"13x5.5",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND 5RS Steel Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":200,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_13x5.5","tire_RR_165_13_standard", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //wheels
+        ["steelwheel_10a_13x5_5", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.50, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+        ["steelwheel_10a_13x5_5", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.50, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheel nodes
+        {"frictionCoef":0.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"collision":true},
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        //rear wheels
+        {"breakGroupType":0},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"breakGroup":""},
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.18},
+        {"wheelOffset":-0.06},
+        {"hubWidth":0.170},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":15000, "hubBeamStrength":66000},
+    ],
+},
+"steelwheel_10a_13x7_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"13x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND 5RS Steel Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":150,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_13x7","tire_RR_195_60_13_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //wheels
+        ["steelwheel_10a_13x7", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+        ["steelwheel_10a_13x7", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheel nodes
+        {"frictionCoef":0.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0.0, 0.0, {"staticCollision":false}],
+        {"collision":true},
+        {"group":"wheelhub_RRR"},
+        ["rrw1rr", -0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1ll", 0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheels
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.18},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.205},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1601000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.44},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":15000, "hubBeamStrength":66000},
+    ],
+},
+"ibishu_wheel_03a_14x5.5_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"14x5.5",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-L Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":200,
+    },
+
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x5.5","tire_RR_175_65_14_standard", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //stock wheels
+        ["ibishu_wheel_03a_14x5_5", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.0, "y":1, "z":1}}],
+        ["ibishu_wheel_03a_14x5_5", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.0, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.165},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":900900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":900900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1301000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.38},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_02a_14x7_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"14x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-ZS Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":250,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x7","tire_RR_185_60_14_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //resized
+        ["ibishu_wheel_02a_15x7",   ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.0, "y":0.94, "z":0.94}}],
+        ["ibishu_wheel_02a_15x7",   ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.0, "y":0.94, "z":0.94}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_05a_14x7_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"14x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-LS Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":250,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x7","tire_RR_185_60_14_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //resized
+        ["ibishu_wheel_05a_15x7",   ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":0.98, "y":0.94, "z":0.94}}],
+        ["ibishu_wheel_05a_15x7",   ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":0.98, "y":0.94, "z":0.94}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_07a_14x7_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"14x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Blades Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.Silver",
+            }
+        },
+        "value":220,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x7","tire_RR_185_60_14_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["ibishu_wheel_07a_14x7_flipped", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":0.98, "y":1, "z":1}}],
+        ["ibishu_wheel_07a_14x7",         ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":0.98, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_07b_14x7_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"14x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Blades Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.White",
+            }
+        },
+        "value":220,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x7","tire_RR_185_60_14_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["ibishu_wheel_07b_14x7_flipped", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":0.98, "y":1, "z":1}}],
+        ["ibishu_wheel_07b_14x7",         ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":0.98, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_06a_14x7_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"14x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Suprema Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":200,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x7","tire_RR_185_60_14_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["ibishu_wheel_06a_14x7",   ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+        ["ibishu_wheel_06a_14x7",   ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_03a_15x7_alt_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"15x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-L Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":260,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x7","tire_RR_195_60_15_standard", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //alloy wheels
+        ["ibishu_wheel_03a_15x7", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.0, "y":1.0, "z":1.0}}],
+        ["ibishu_wheel_03a_15x7", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.0, "y":1.0, "z":1.0}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        {"collision":true},
+        {"selfCollision":true},
+        //rear wheels
+        {"nodeWeight":5.0},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0, 0],
+        {"group":"wheelhub_RRR"},
+        ["rrw1rr", -0.57, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1ll", 0.57, 0, 0],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":78500,"beamStrength":434000},
+        {"beamSpring":1501000,"beamDamp":25},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_05a_15x7_alt_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"15x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-LS Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":360,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x7","tire_RR_205_50_15_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //alloy wheels
+        ["ibishu_wheel_05a_15x7", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.0, "y":1.0, "z":1.0}}],
+        ["ibishu_wheel_05a_15x7", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.0, "y":1.0, "z":1.0}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        {"collision":true},
+        {"selfCollision":true},
+        //rear wheels
+        {"nodeWeight":5.0},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0, 0],
+        {"group":"wheelhub_RRR"},
+        ["rrw1rr", -0.57, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1ll", 0.57, 0, 0],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":78500,"beamStrength":434000},
+        {"beamSpring":1501000,"beamDamp":25},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_02a_15x7_alt_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"15x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-ZS Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":360,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x7","tire_RR_205_50_15_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //alloy wheels
+        ["ibishu_wheel_02a_15x7", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.0, "y":1.0, "z":1.0}}],
+        ["ibishu_wheel_02a_15x7", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.0, "y":1.0, "z":1.0}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        {"collision":true},
+        {"selfCollision":true},
+        //rear wheels
+        {"nodeWeight":5.0},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0, 0],
+        {"group":"wheelhub_RRR"},
+        ["rrw1rr", -0.57, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1ll", 0.57, 0, 0],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":78500,"beamStrength":434000},
+        {"beamSpring":1501000,"beamDamp":25},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_07a_15x7_alt_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"15x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Blades Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.Silver",
+            }
+        },
+        "value":320,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x7","tire_RR_205_50_15_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //alloy wheels
+        //resized
+        ["ibishu_wheel_07a_14x7_flipped", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":0.98, "y":1.065, "z":1.065}}],
+        ["ibishu_wheel_07a_14x7",         ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":0.98, "y":1.065, "z":1.065}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        {"collision":true},
+        {"selfCollision":true},
+        //rear wheels
+        {"nodeWeight":5.0},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0, 0],
+        {"group":"wheelhub_RRR"},
+        ["rrw1rr", -0.57, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1ll", 0.57, 0, 0],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":78500,"beamStrength":434000},
+        {"beamSpring":1501000,"beamDamp":25},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_07b_15x7_alt_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"15x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Blades Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.White",
+            }
+        },
+        "value":320,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x7","tire_RR_205_50_15_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //alloy wheels
+        //resized
+        ["ibishu_wheel_07b_14x7_flipped", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":0.98, "y":1.065, "z":1.065}}],
+        ["ibishu_wheel_07b_14x7",         ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":0.98, "y":1.065, "z":1.065}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        {"collision":true},
+        {"selfCollision":true},
+        //rear wheels
+        {"nodeWeight":5.0},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0, 0],
+        {"group":"wheelhub_RRR"},
+        ["rrw1rr", -0.57, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0, 0],
+        {"group":"wheelhub_RRL"},
+        ["rrw1ll", 0.57, 0, 0],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+   "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":78500,"beamStrength":434000},
+        {"beamSpring":1501000,"beamDamp":25},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_11a_13x5_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"13x5",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Steel Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":100,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_13x5","tire_RR_165_70_13_standard", "Rear Rear Tires"],
+        ["hubcap_RR_13","", "Rear Rear Hubcaps"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //stock wheels
+        ["ibishu_wheel_11a_13x5", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.478, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+        ["ibishu_wheel_11a_13x5", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.478, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":78500,"beamStrength":434000},
+        {"beamSpring":1501000,"beamDamp":25},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.18},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.160},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":901000, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":901000, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1351000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":15000, "hubBeamStrength":66000},
+    ],
+},
+"ibishu_steelwheel_11a_13x5_RR_old": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"13x5",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Steel Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.Weathered",
+            }
+        },
+        "value":50,
+    },
+
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_13x5","tire_RR_165_70_13_old", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //stock wheels
+        ["ibishu_wheel_11b_13x5", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+        ["ibishu_wheel_11b_13x5", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":78500,"beamStrength":434000},
+        {"beamSpring":1501000,"beamDamp":25},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.18},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.160},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":901000, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":901000, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1401000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":15000, "hubBeamStrength":66000},
+    ],
+},
+"ibishu_wheel_10a_15x8_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"15x8",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Turbo Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.Silver",
+            }
+        },
+        "value":700,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x8_altb","tire_RR_225_50_15_altb_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //wheels
+         ["ibishu_wheel_10a_15x8", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":-0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+         ["ibishu_wheel_10a_15x8", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":-0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheel
+        {"nodeWeight":5.0},
+        {"selfCollision":true},
+        {"collision":true},
+        {"frictionCoef":0.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r",-0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1rr",-0.60,0.0,0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l",0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1ll",0.60,0.0,0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":"FLT_MAX"},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.015},
+        {"hubWidth":0.225},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":10},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":10},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":10},
+        {"hubNodeWeight":0.42},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_10b_15x8_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"15x8",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Turbo Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.Gold",
+            }
+        },
+        "value":700,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x8_altb","tire_RR_225_50_15_altb_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         //wheels
+         ["ibishu_wheel_10b_15x8", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":-0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+         ["ibishu_wheel_10b_15x8", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":-0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheel
+        {"nodeWeight":5.0},
+        {"selfCollision":true},
+        {"collision":true},
+        {"frictionCoef":0.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r",-0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1rr",-0.60,0.0,0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l",0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1ll",0.60,0.0,0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":"FLT_MAX"},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.015},
+        {"hubWidth":0.225},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":10},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":10},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":10},
+        {"hubNodeWeight":0.42},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_10a_15x10_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"15x10",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Turbo Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.Silver",
+            }
+        },
+        "value":800,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x10_alt","tire_RR_285_40_15_alt_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //wheels
+        ["ibishu_wheel_10a_15x10", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.50, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+        ["ibishu_wheel_10a_15x10", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.50, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheel
+        {"nodeWeight":5.0},
+        {"selfCollision":true},
+        {"collision":true},
+        {"frictionCoef":0.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r",-0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1rr",-0.60,0.0,0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l",0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1ll",0.60,0.0,0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":"FLT_MAX"},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.035},
+        {"hubWidth":0.275},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":990900, "hubTreadBeamDamp":10},
+        {"hubPeripheryBeamSpring":990900, "hubPeripheryBeamDamp":10},
+        {"hubSideBeamSpring":1451000, "hubSideBeamDamp":10},
+        {"hubNodeWeight":0.46},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_10b_15x10_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelName",
+            "ctx":{
+                "size":"15x10",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Turbo Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+                "color":"ui.vehicleconfig.information.color.Gold",
+            }
+        },
+        "value":800,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_15x10_alt","tire_RR_285_40_15_alt_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //wheels
+        ["ibishu_wheel_10b_15x10", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.50, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1, "y":1, "z":1}}],
+        ["ibishu_wheel_10b_15x10", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.50, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheel
+        {"nodeWeight":5.0},
+        {"selfCollision":true},
+        {"collision":true},
+        {"frictionCoef":0.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r",-0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1rr",-0.60,0.0,0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l",0.33,0.0,0.0, {"staticCollision":false}],
+        ["rrw1ll",0.60,0.0,0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":"FLT_MAX"},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.205},
+        {"wheelOffset":-0.035},
+        {"hubWidth":0.275},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":990900, "hubTreadBeamDamp":10},
+        {"hubPeripheryBeamSpring":990900, "hubPeripheryBeamDamp":10},
+        {"hubSideBeamSpring":1451000, "hubSideBeamDamp":10},
+        {"hubNodeWeight":0.46},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_12a_14x7_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"14x7",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-RS Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":250,
+    },
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x7","tire_RR_185_60_14_sport", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //resized
+        ["ibishu_wheel_12a_14x7",   ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.0, "y":1, "z":1}}],
+        ["ibishu_wheel_12a_14x7",   ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.0, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.31, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.57, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.2},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":945900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":945900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1501000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.40},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+"ibishu_wheel_13a_14x5.5_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.generic.wheelNameNoColor",
+            "ctx":{
+                "size":"14x5.5",
+                "type":{
+                    "txt":"ui.vehicleconfig.information.type.BRAND Type-F Rear Rear Wheels",
+                    "ctx":{
+                        "brand1":"ui.vehicleconfig.brand.Ibishu",
+                    }
+                },
+            }
+        },
+        "value":200,
+    },
+
+    "slotType" : "wheel_RR_4",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["tire_RR_14x5.5","tire_RR_175_65_14_standard", "Rear Rear Tires"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //stock wheels
+        ["ibishu_wheel_13a_14x5_5", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":-0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.0, "y":1, "z":1}}],
+        ["ibishu_wheel_13a_14x5_5", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x": 0.48, "y":0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.0, "y":1, "z":1}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        //rear wheels
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"selfCollision":true},
+        {"collision":true},
+        {"nodeWeight":4.5},
+        {"nodeMaterial":"|NM_METAL"},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_RRR"},
+        ["rrw1r", -0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1rr", -0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_RRL"},
+        ["rrw1l", 0.33, 0.0, 0.0, {"staticCollision":false}],
+        ["rrw1ll", 0.55, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamSpring":1501000,"beamDamp":25},
+        {"beamDeform":78500,"beamStrength":434000},
+        //rear wheel
+        ["rrw1r","rrw1rr"],
+        ["rrw1l","rrw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+
+        //general settings
+        {"hubRadius":0.195},
+        {"wheelOffset":-0.04},
+        {"hubWidth":0.165},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":900900, "hubTreadBeamDamp":6},
+        {"hubPeripheryBeamSpring":900900, "hubPeripheryBeamDamp":6},
+        {"hubSideBeamSpring":1301000, "hubSideBeamDamp":6},
+        {"hubNodeWeight":0.38},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":36500, "hubBeamStrength":67000},
+    ],
+},
+}

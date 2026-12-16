@@ -1,0 +1,250 @@
+{
+"covet_lip_F": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Unpainted Front Lip",
+        "value":90,
+    },
+    "slotType" : "covet_lip_F",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_lip_F", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.66,  -1.85,   0.20],
+        ["fb2r", -0.38,  -1.91,   0.20],
+        ["fb2",   0,     -1.93,   0.20],
+        ["fb2l",  0.38,  -1.91,   0.20],
+        ["fb2ll", 0.66,  -1.85,   0.20],
+
+        ["fb4rr",-0.78,  -1.58,   0.20],
+        ["fb4ll", 0.78,  -1.58,   0.20],
+        {"group":""},
+    ],
+},
+"covet_lip_F_alt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Painted Front Lip",
+        "value":100,
+    },
+    "slotType" : "covet_lip_F",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_lip_F_alt", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.66,  -1.85,   0.20],
+        ["fb2r", -0.38,  -1.91,   0.20],
+        ["fb2",   0,     -1.93,   0.20],
+        ["fb2l",  0.38,  -1.91,   0.20],
+        ["fb2ll", 0.66,  -1.85,   0.20],
+
+        ["fb4rr",-0.78,  -1.58,   0.20],
+        ["fb4ll", 0.78,  -1.58,   0.20],
+        {"group":""},
+    ],
+},
+"covet_lip_F_sport": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Sport Front Lip",
+        "value":120,
+    },
+    "slotType" : "covet_lip_F",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_bumper_lip_F_sport", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.66,  -1.85,   0.20],
+        ["fb2r", -0.38,  -1.91,   0.20],
+        ["fb2",   0,     -1.93,   0.20],
+        ["fb2l",  0.38,  -1.91,   0.20],
+        ["fb2ll", 0.66,  -1.85,   0.20],
+
+        ["fb4rr",-0.78,  -1.58,   0.20],
+        ["fb4ll", 0.78,  -1.58,   0.20],
+        {"group":""},
+    ],
+},
+"covet_lip_F_rally": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rally Front Lip",
+        "value":250,
+    },
+    "slotType" : "covet_lip_F",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_lip_F_rally", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.66,  -1.85,   0.20],
+        ["fb2r", -0.38,  -1.91,   0.20],
+        ["fb2",   0,     -1.93,   0.20],
+        ["fb2l",  0.38,  -1.91,   0.20],
+        ["fb2ll", 0.66,  -1.85,   0.20],
+
+        ["fb4rr",-0.78,  -1.58,   0.20],
+        ["fb4ll", 0.78,  -1.58,   0.20],
+        {"group":""},
+    ],
+},
+"covet_lip_F_fl": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Front Lip",
+        "value":120,
+    },
+    "slotType" : "covet_lip_F_fl",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_bumper_F_fl_lip", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.67,  -1.84,   0.215],
+        ["fb2r", -0.38,  -1.94,   0.215],
+        ["fb2",   0,     -1.95,   0.20],
+        ["fb2l",  0.38,  -1.94,   0.215],
+        ["fb2ll", 0.67,  -1.84,   0.215],
+
+        ["fb4rr",-0.78,  -1.58,   0.20],
+        ["fb4ll", 0.78,  -1.58,   0.20],
+        {"group":""},
+    ],
+},
+"covet_lip_F_fl_custom": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Custom Front Lip",
+        "value":110,
+    },
+    "slotType" : "covet_lip_F_fl",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_lip_F_fl", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.67,  -1.84,   0.215],
+        ["fb2r", -0.38,  -1.94,   0.215],
+        ["fb2",   0,     -1.95,   0.20],
+        ["fb2l",  0.38,  -1.94,   0.215],
+        ["fb2ll", 0.67,  -1.84,   0.215],
+
+        ["fb4rr",-0.78,  -1.58,   0.20],
+        ["fb4ll", 0.78,  -1.58,   0.20],
+        {"group":""},
+    ],
+},
+"covet_lip_F_fl_rally": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rally Front Lip",
+        "value":250,
+    },
+    "slotType" : "covet_lip_F_fl",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_lip_F_fl_rally", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.67,  -1.84,   0.215],
+        ["fb2r", -0.38,  -1.94,   0.215],
+        ["fb2",   0,     -1.95,   0.20],
+        ["fb2l",  0.38,  -1.94,   0.215],
+        ["fb2ll", 0.67,  -1.84,   0.215],
+
+        ["fb4rr",-0.78,  -1.58,   0.20],
+        ["fb4ll", 0.78,  -1.58,   0.20],
+        {"group":""},
+    ],
+},
+"covet_lip_F_midengine_rally": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rally Front Lip",
+        "value":250,
+    },
+    "slotType" : "covet_lip_F_midengine_rally",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_lip_F_midengine_rally", ["covet_bumper_F"]],
+    ],
+    "nodes": [
+        ["id",    "posX", "posY", "posZ"],
+        //--redefine nodes to move them
+        {"nodeMaterial":"|NM_PLASTIC"},
+        {"frictionCoef":0.8},
+        {"nodeWeight":0.6},
+        {"group":"covet_bumper_F"},
+        {"collision":true},
+        {"selfCollision":true},
+        ["fb2rr",-0.69,  -1.89,   0.18],
+        ["fb2r", -0.38,  -1.97,   0.18],
+        ["fb2",   0,     -2.00,   0.18],
+        ["fb2l",  0.38,  -1.97,   0.18],
+        ["fb2ll", 0.69,  -1.89,   0.18],
+
+        ["fb4rr",-0.83,  -1.58,   0.18],
+        ["fb4ll", 0.83,  -1.58,   0.18],
+        {"group":""},
+    ],
+},
+}

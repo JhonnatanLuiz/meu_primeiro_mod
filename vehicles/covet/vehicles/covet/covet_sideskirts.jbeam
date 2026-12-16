@@ -1,0 +1,155 @@
+{
+"covet_sideskirts": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Unpainted Side Skirts",
+        "value":20,
+    },
+    "slotType" : "covet_sideskirts",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_sideskirt_R", ["covet_body","covet_sideskirt_R"]],
+        ["covet_sideskirt_L", ["covet_body","covet_sideskirt_L"]],
+        ["covet_sideskirt_fender_R", ["covet_fender_R"]],
+        ["covet_sideskirt_fender_L", ["covet_fender_L"]],
+    ],
+},
+"covet_sideskirts_alt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Side Skirts",
+        "value":70,
+    },
+    "slotType" : "covet_sideskirts",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_sideskirt_R_alt", ["covet_body","covet_sideskirt_R"]],
+        ["covet_sideskirt_L_alt", ["covet_body","covet_sideskirt_L"]],
+        ["covet_sideskirt_fender_R_alt", ["covet_fender_R"]],
+        ["covet_sideskirt_fender_L_alt", ["covet_fender_L"]],
+    ],
+},
+"covet_bodykit": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Side Skirts",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Okudai"
+            }
+        },
+        "value":350,
+    },
+    "slotType" : "covet_sideskirts",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_bodykit_R", ["covet_body","covet_sideskirt_R"]],
+        ["covet_bodykit_L", ["covet_body","covet_sideskirt_L"]],
+        ["covet_bodykit_door_R", ["covet_door_R"]],
+        ["covet_bodykit_door_L", ["covet_door_L"]],
+    ],
+    "nodes": [
+         ["id",   "posX", "posY", "posZ"],
+         {"selfCollision":true},
+         {"collision":true},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"nodeWeight":0.7},
+         {"frictionCoef":0.5},
+         {"group":"covet_sideskirt_R"},
+         ["ss1r",-0.82,  -0.90,   0.175],
+         ["ss2r",-0.82,  -0.15,   0.175],
+         ["ss3r",-0.82,   0.42,   0.175],
+         ["ss4r",-0.83,   0.90,   0.175],
+         {"group":"covet_sideskirt_L"},
+         ["ss1l", 0.82,  -0.90,   0.175],
+         ["ss2l", 0.82,  -0.15,   0.175],
+         ["ss3l", 0.82,   0.42,   0.175],
+         ["ss4l", 0.83,   0.90,   0.175],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":230460,"beamDamp":116},
+          {"beamDeform":25155,"beamStrength":60180},
+          //main shape
+          {"deformLimitExpansion":1.1},
+          ["ss1r", "ss2r"],
+          ["ss2r", "ss3r"],
+          ["ss3r", "ss4r"],
+
+          ["ss1l", "ss2l"],
+          ["ss2l", "ss3l"],
+          ["ss3l", "ss4l"],
+
+          ["ss4r", "q6r"],
+          ["ss3r", "q5r"],
+          ["ss1r", "f5rr"],
+
+          ["ss4l", "q6l"],
+          ["ss3l", "q5l"],
+          ["ss1l", "f5ll"],
+
+          //corners
+          {"deformLimitExpansion":""},
+          ["ss2r", "f5rr"],
+          ["ss2l", "f5ll"],
+          ["ss2r", "q5r"],
+          ["ss2l", "q5l"],
+
+          //cross
+          ["ss4r", "q5r"],
+          ["ss4l", "q5l"],
+          ["ss3r", "q6r"],
+          ["ss3l", "q6l"],
+
+          {"beamDeform":5000,"beamStrength":10000},
+          //horiz attach
+          {"deformLimitExpansion":1.1},
+          ["ss1r", "f1rr"],
+          ["ss1l", "f1ll"],
+          ["ss2r", "f2rr"],
+          ["ss2l", "f2ll"],
+          ["ss3r", "f3rr"],
+          ["ss3l", "f3ll"],
+          ["ss4r", "f4rr"],
+          ["ss4l", "f4ll"],
+
+          //cross
+          {"deformLimitExpansion":""},
+          ["ss4r", "f3rr"],
+          ["ss4l", "f3ll"],
+          ["ss3r", "f4rr"],
+          ["ss3l", "f4ll"],
+          ["ss2r", "f3rr"],
+          ["ss2l", "f3ll"],
+          ["ss2r", "f1rr"],
+          ["ss2l", "f1ll"],
+          ["ss1r", "f2rr"],
+          ["ss1l", "f2ll"],
+
+          {"beamDeform":5000,"beamStrength":10000},
+          //attach to fender
+          {"breakGroupType":1},
+          {"breakGroup":"fender_a_R"},
+          ["ss1r", "fe2r"],
+          ["ss1r", "fe3r"],
+          ["ss1r", "fe1r"],
+
+          {"breakGroup":"fender_a_L"},
+          ["ss1l", "fe2l"],
+          ["ss1l", "fe3l"],
+          ["ss1l", "fe1l"],
+          {"breakGroupType":0},
+          {"breakGroup":""},
+          {"deformLimitExpansion":1.1},
+    ],
+    "triangles": [
+            ["id1:", "id2:", "id3:"],
+            {"groundModel":"plastic"},
+            {"dragCoef":3.28},
+            {"group":"covet_bodykit"},
+            //["q6r","ss4r","ss3r"],
+            //["q6r","ss3r","q5r"],
+    ],
+},
+}

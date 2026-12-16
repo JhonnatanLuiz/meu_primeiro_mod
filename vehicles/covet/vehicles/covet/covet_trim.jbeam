@@ -1,0 +1,53 @@
+{
+"covet_trim": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Trim",
+        "value":235,
+    },
+
+    "slotType" : "covet_trim",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_trim_door_R", ["covet_door_R"]],
+        ["covet_trim_door_L", ["covet_door_L"]],
+        ["covet_trim_fender_R", ["covet_fender_R"]],
+        ["covet_trim_fender_L", ["covet_fender_L"]],
+        ["covet_trim_quarterpanel", ["covet_body"]],
+    ],
+},
+"covet_trim_alt": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Body-Colored Trim",
+        "value":400,
+    },
+
+    "slotType" : "covet_trim",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_trim_door_R_alt", ["covet_door_R"]],
+        ["covet_trim_door_L_alt", ["covet_door_L"]],
+        ["covet_trim_fender_R_alt", ["covet_fender_R"]],
+        ["covet_trim_fender_L_alt", ["covet_fender_L"]],
+        ["covet_trim_quarterpanel_alt", ["covet_body"]],
+    ],
+},
+"covet_trim_midengine": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Body-Colored Trim",
+        "value":300,
+    },
+
+    "slotType" : "covet_trim_midengine",
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["covet_trim_door_R_alt", ["covet_door_R"]],
+        ["covet_trim_door_L_alt", ["covet_door_L"]],
+        ["covet_trim_fender_R_alt", ["covet_fender_R"]],
+        ["covet_trim_fender_L_alt", ["covet_fender_L"]],
+    ],
+
+},
+}

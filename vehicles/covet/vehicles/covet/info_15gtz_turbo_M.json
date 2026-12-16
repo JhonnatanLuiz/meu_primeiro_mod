@@ -1,0 +1,95 @@
+{
+  "0-100 km/h":8.1,
+  "0-100 mph":18.2,
+  "0-120 mph":70.2,
+  "0-200 km/h":32.3,
+  "0-60 mph":7.3,
+  "100-0 km/h":34.9,
+  "100-200 km/h":24.2,
+  "60-0 mph":107.1,
+  "60-100 mph":10.8,
+  "60-120 mph":62.6,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.85,
+      -0.202
+    ],
+    [
+      1.23,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.128,
+  "Config Type":"Factory",
+  "Configuration":"vehiclesData.covet.15gtz_turbo_M.Configuration",
+  "Description":"vehiclesData.covet.15gtz_turbo_M.Description",
+  "Drag Times":{
+    "time_0_60":5.7335000857711,
+    "time_1000":12.28300018236,
+    "time_1_4":14.750000219792,
+    "time_1_8":9.4005001410842,
+    "time_330":6.0335000902414,
+    "time_60":2.066500030458,
+    "velAt_1_4":41.297307076102,
+    "velAt_1_8":33.394777970774
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"Turbo",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "turbocharger":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":9.7713461481422
+    },
+    "performanceIndex":57.267265523803,
+    "power":{
+      "propulsionPowerCombined":113046.15288179
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":5.7335000857711,
+    "time_1000":12.28300018236,
+    "time_1_4":14.750000219792,
+    "time_1_8":9.4005001410842,
+    "time_330":6.0335000902414,
+    "time_60":2.066500030458,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Sports",
+      "minPI":41,
+      "name":"B"
+    },
+    "velAt_1_4":41.297307076102,
+    "velAt_1_8":33.394777970774,
+    "weight":1202.4654541016
+  },
+  "Population":500,
+  "Power":151,
+  "PowerPeakRPM":"5850 - 6700",
+  "Propulsion":"ICE",
+  "Top Speed":62.443173061243,
+  "Torque":200,
+  "TorquePeakRPM":"3900 - 5250",
+  "Transmission":"Manual",
+  "Value":38500,
+  "Weight":1086,
+  "Weight/Power":7.192052980132,
+  "defaultPaintName1":"Royal Green",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.13s_M.vehicleSelectorSubGroup"
+}

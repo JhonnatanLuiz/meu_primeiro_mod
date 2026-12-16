@@ -1,0 +1,87 @@
+{
+  "100-0 km/h":36.9,
+  "60-0 mph":112.6,
+  "BoundingBox":[
+    [
+      -0.58,
+      -1.885,
+      -0.192
+    ],
+    [
+      1.14,
+      2,
+      1.13
+    ]
+  ],
+  "Braking G":1.065,
+  "Config Type":"Drift",
+  "Configuration":"vehiclesData.covet.skidplate.Configuration",
+  "Description":"vehiclesData.covet.skidplate.Description",
+  "Drag Times":{
+    "time_1000":23.565500348806,
+    "time_1_4":29.366000436246,
+    "time_1_8":16.999500252306,
+    "time_330":9.9660001471639,
+    "time_60":3.166000045836,
+    "velAt_1_4":17.13455730886,
+    "velAt_1_8":15.139885828515
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":3.758079446891
+    },
+    "performanceIndex":4.1785510756466,
+    "power":{
+      "propulsionPowerCombined":64687.721858656
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_1000":23.565500348806,
+    "time_1_4":29.366000436246,
+    "time_1_8":16.999500252306,
+    "time_330":9.9660001471639,
+    "time_60":3.166000045836,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Economy/Utility",
+      "minPI":0,
+      "name":"D"
+    },
+    "velAt_1_4":17.13455730886,
+    "velAt_1_8":15.139885828515,
+    "weight":1068.1907958984
+  },
+  "Population":0,
+  "Power":87,
+  "PowerPeakRPM":"5850 - 6500",
+  "Propulsion":"ICE",
+  "Region":"northAmerica",
+  "Top Speed":18.594521865186,
+  "Torque":120,
+  "TorquePeakRPM":"3000 - 4400",
+  "Transmission":"Manual",
+  "Weight":986,
+  "Weight/Power":11.333333333333,
+  "defaultPaintName1":"Autumn Yellow",
+  "defaultPaintName2":"Charcoal",
+  "defaultPaintName3":"Charcoal",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

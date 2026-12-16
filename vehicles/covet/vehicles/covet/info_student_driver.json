@@ -1,0 +1,93 @@
+{
+  "0-100 km/h":13.2,
+  "0-100 mph":46.6,
+  "0-60 mph":12.3,
+  "100-0 km/h":37.5,
+  "60-0 mph":115.7,
+  "60-100 mph":34.3,
+  "BoundingBox":[
+    [
+      -0.58,
+      -1.85,
+      -0.2
+    ],
+    [
+      1.23,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.049,
+  "Config Type":"Custom",
+  "Configuration":"vehiclesData.covet.student_driver.Configuration",
+  "Description":"vehiclesData.covet.student_driver.Description",
+  "Drag Times":{
+    "time_0_60":11.818000178784,
+    "time_1000":15.284500230104,
+    "time_1_4":18.417500276119,
+    "time_1_8":11.60100017488,
+    "time_330":7.3840001113713,
+    "time_60":2.4175000376999,
+    "velAt_1_4":32.588458034729,
+    "velAt_1_8":26.196807742725
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "InsuranceClass":"commercial",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":8.3645979502393
+    },
+    "performanceIndex":27.442033789083,
+    "power":{
+      "propulsionPowerCombined":57700.531883351
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":11.818000178784,
+    "time_1000":15.284500230104,
+    "time_1_4":18.417500276119,
+    "time_1_8":11.60100017488,
+    "time_330":7.3840001113713,
+    "time_60":2.4175000376999,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Standard",
+      "minPI":21,
+      "name":"C"
+    },
+    "velAt_1_4":32.588458034729,
+    "velAt_1_8":26.196807742725,
+    "weight":1166.7163085938
+  },
+  "Population":300,
+  "Power":78,
+  "PowerPeakRPM":"5600 - 6500",
+  "Propulsion":"ICE",
+  "Region":"northAmerica",
+  "Top Speed":50.469381844153,
+  "Torque":115,
+  "TorquePeakRPM":"2850 - 4150",
+  "Transmission":"Manual",
+  "Value":18750,
+  "Weight":1051,
+  "Weight/Power":13.474358974359,
+  "defaultPaintName1":"White",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

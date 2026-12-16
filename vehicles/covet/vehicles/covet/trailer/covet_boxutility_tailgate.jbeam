@@ -1,0 +1,267 @@
+{
+"covet_boxutility_tailgate": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Tailgate",
+        "value":120,
+    },
+    "slotType" : "covet_boxutility_tailgate",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["covet_boxutility_tailgate", ["covet_boxutility_tailgate"],[],{"pos":{"x":0.0, "y":0.0, "z":0.0}}],
+    ],
+    "controller": [
+        ["fileName"],
+        ["advancedCouplerControl", {"name":"tailgateCoupler"}],
+    ]
+    "tailgateCoupler":{
+        "couplerNodes":[
+            ["cid1",    "cid2",     "autoCouplingStrength",    "autoCouplingRadius",   "autoCouplingLockRadius",   "autoCouplingSpeed", "couplingStartRadius",  "breakGroup"]
+            ["ts1ll",  "tlc1l",     20000,                     0.015,                  0.005,                      0.2,                 0.1,                   "tailgatelatch_L", {"forceCid1":"tg4", "forceCid2":"tg1"}]
+            ["ts1rr",  "tlc1r",     20000,                     0.015,                  0.005,                      0.2,                 0.1,                   "tailgatelatch_R", {"forceCid1":"tg4", "forceCid2":"tg1"}]
+        ]
+        "groupType": "autoCoupling",
+        "attachSoundVolume":1,
+        "detachSoundVolume":1,
+        "soundNode:":["tg1"]
+        "attachSoundEvent": "event:>Vehicle>Latches>Special>utilitytrailer_small_close",
+        "detachSoundEvent": "event:>Vehicle>Latches>Special>utilitytrailer_small_open",
+        "breakSoundEvent":""
+        "openForceMagnitude": 20,
+        "openForceDuration": 0.2,
+        "closeForceMagnitude": 90,
+        "closeForceDuration": 3.0
+    }
+    "triggers2":[
+        ["id", "idRef:", "idX:", "idY:", "type", "size", "baseRotation", "rotation", "translation", "baseTranslation"],
+        ["tailgateL", "tg1ll","tg1l","tg2ll", "box", {"x":0.15, "y":0.08, "z":0.08}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0, "y":-0.02, "z":-0.05}, {"deformGroup":"tailgatehinge_L", "color":[1, 0.5, 0, 1]}],
+        ["tailgateR", "tg1rr","tg1r","tg2rr", "box", {"x":0.15, "y":0.08, "z":0.08}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0, "y":0, "z":0}, {"x":0.0, "y":-0.02, "z":-0.03}, {"deformGroup":"tailgatehinge_R", "color":[1, 0.5, 0, 1]}],
+    ],
+    "actionsEnabled": [
+        ["id"],
+        ["tailgate"],
+    ],
+    "triggerEventLinks2":[
+        ["triggerId:triggers2", "triggerInput", "inputAction"],
+        ["tailgateL", "action0", "tailgate"],
+        ["tailgateR", "action0", "tailgate"],
+    ],
+    "nodes": [
+         ["id",    "posX",  "posY",  "posZ"],
+         {"frictionCoef":0.5},
+         {"nodeMaterial":"|NM_METAL"},
+         //--TAILGATE--
+         {"collision":true},
+         {"selfCollision":true},
+         {"group":"covet_boxutility_tailgate"},
+         {"nodeWeight":1.1},
+         ["tg1rr",-0.70000, 3.20873, 0.89535],
+         ["tg1r", -0.28000, 3.20873, 0.89535],
+         ["tg1l",  0.28000, 3.20873, 0.89535],
+         ["tg1ll", 0.70000, 3.20873, 0.89535],
+         {"nodeWeight":1.5},
+         ["tg2rr",-0.70000, 3.20873, 0.50534],
+         ["tg2r", -0.28000, 3.20873, 0.50534],
+         ["tg2l",  0.28000, 3.20873, 0.50534],
+         ["tg2ll", 0.70000, 3.20873, 0.50534],
+         //hinge
+         {"selfCollision":false},
+         ["tg3rr",-0.65000, 3.21873, 0.45034],
+         ["tg3",   0.00000, 3.21873, 0.45034],
+         ["tg3ll", 0.65000, 3.21873, 0.45034],
+
+         //rigidifier
+         {"selfCollision":false},
+         {"collision":false},
+         {"group":""},
+         {"nodeWeight":1.2},
+         ["tg4",   0.00000, 2.9,     0.83],
+         //force node
+         {"nodeWeight":0.4},
+         ["tg1",   0.00000, 3.198,   0.89530],
+         //latch nodes
+         {"collision":false},
+         {"selfCollision":false},
+         {"group":""},
+         {"nodeWeight":1.15},
+         ["tlc1r",-0.73,    3.20873, 0.89530],
+         ["tlc1l", 0.73,    3.20873, 0.89530],
+    ],
+    "rails": {
+        "tailgate_latch":{
+            "links:":["tlc1l","tg1l","tg1r","tlc1r"], "broken:":[], "looped":false, "capped":true,
+        },
+    },
+    "slidenodes": [
+        ["id:", "railName", "attached", "fixToRail", "tolerance", "spring", "strength", "capStrength"],
+        ["tg1rr", "tailgate_latch", true, true, 0.0, 1501000, "FLT_MAX", "FLT_MAX"],
+        ["tg1ll", "tailgate_latch", true, true, 0.0, 1501000, "FLT_MAX", "FLT_MAX"],
+        ["tg1", "tailgate_latch", true, true, 0.0, 1501000, "FLT_MAX", "FLT_MAX"],
+    ],
+    "beams": [
+          ["id1:",  "id2:"],
+          //--TAILGATE--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":1501000,"beamDamp":150},
+          {"beamDeform":25000,"beamStrength":"FLT_MAX"},
+          //tailgate main shape
+          ["tg1ll", "tg2ll"],
+          ["tg1rr", "tg2rr"],
+          ["tg1l",  "tg2l"],
+          ["tg1r",  "tg2r"],
+          ["tg2ll", "tg2l"],
+          ["tg1ll", "tg1l"],
+          ["tg1rr", "tg1r"],
+          ["tg2rr", "tg2r"],
+          ["tg1l",  "tg1r"],
+          ["tg2l",  "tg2r"],
+
+          //surficial crossing
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          ["tg1ll", "tg2l"],
+          ["tg2ll", "tg1l"],
+          ["tg1rr", "tg2r"],
+          ["tg2rr", "tg1r"],
+          ["tg1l",  "tg2r"],
+          ["tg2l",  "tg1r"],
+
+          //rigidifier
+          {"beamDeform":4500,"beamStrength":"FLT_MAX"},
+          ["tg1rr", "tg4"],
+          ["tg2rr", "tg4"],
+          ["tg1r",  "tg4"],
+          ["tg2r",  "tg4"],
+          ["tg1ll", "tg4"],
+          ["tg2ll", "tg4"],
+          ["tg1l",  "tg4"],
+          ["tg2l",  "tg4"],
+
+          ["tg3rr", "tg4"],
+          ["tg3",   "tg4"],
+          ["tg3ll", "tg4"],
+
+          //rigids
+          {"beamDeform":4500,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1001000,"beamDamp":150},
+          ["tg2l",  "tg2rr"],
+          ["tg2ll", "tg2r"],
+          ["tg1l",  "tg1rr"],
+          ["tg1ll", "tg1r"],
+
+          //anti stretch
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.1, "beamShortBound":1.0},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+          {"beamLimitSpring":1001000,"beamLimitDamp":100},
+          ["tg1rr", "tg1ll"],
+          ["tg2rr", "tg2ll"],
+
+          //hinge
+          {"disableTriangleBreaking":true},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":1501000,"beamDamp":150},
+          {"beamDeform":15000,"beamStrength":"FLT_MAX"},
+          ["tg2ll", "tg3ll"],
+          ["tg3ll", "tg2l"],
+          ["tg2l",  "tg3"],
+          ["tg3",   "tg2r"],
+          ["tg2r",  "tg3rr"],
+          ["tg3rr", "tg2rr"],
+          ["tg3rr", "tg1rr"],
+          ["tg3ll", "tg1ll"],
+          ["tg3",   "tg1l"],
+          ["tg3",   "tg1r"],
+
+          {"beamDeform":14000,"beamStrength":22000},
+          {"breakGroup":"tailgatehinge_a"},
+          ["tg3",   "t1r"],
+          ["tg3rr", "t1rr"],
+          ["tg3rr", "t11rr"],
+          ["tg3rr", "t1r"],
+          ["tg3rr", "t11r"],
+          ["tg3rr", "t2rr"],
+          ["tg3rr", "t12rr"],
+          ["tg3rr", "t11"],
+
+          {"breakGroup":"tailgatehinge_b"},
+          ["tg3",   "t11r"],
+          ["tg3",   "t11l"],
+          ["tg3",   "t2l"],
+          ["tg3",   "t2r"],
+          ["tg3",   "t12r"],
+          ["tg3",   "t12l"],
+          ["tg3",   "t11"],
+
+          {"breakGroup":"tailgatehinge_c"},
+          ["tg3",   "t1l"],
+          ["tg3ll", "t1ll"],
+          ["tg3ll", "t11ll"],
+          ["tg3ll", "t1l"],
+          ["tg3ll", "t11l"],
+          ["tg3ll", "t2ll"],
+          ["tg3ll", "t12ll"],
+          ["tg3ll", "t11"],
+
+          {"breakGroup":""},
+
+          //latches
+          {"beamSpring":390840,"beamDamp":100},
+          {"beamDeform":14250,"beamStrength":"FLT_MAX"},
+          ["tg1ll", "tlc1l"],
+          ["tg1rr", "tlc1r"],
+          ["tg1",   "tg1r"],
+          ["tg1",   "tg1l"],
+          ["tg2ll", "tlc1l"],
+          ["tg2rr", "tlc1r"],
+          ["tg1",   "tg2r"],
+          ["tg1",   "tg2l"],
+          ["tg4",   "tlc1l"],
+          ["tg4",   "tlc1r"],
+          ["tg1",   "tg4"],
+          //limiter
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.5, "beamShortBound":1.0},
+          {"beamSpring":0,"beamDamp":32.5,"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+          {"beamLimitSpring":2251000,"beamLimitDamp":200},
+          {"breakGroup":"tailgatehinge_a"},
+          {"breakGroup":"tailgate_supportBeams"},
+
+          //--TAILGATE SUPPORT BEAMS--
+          {"beamType":"|SUPPORT","beamLongBound":3},
+          {"beamSpring":2001000,"beamDamp":100},
+          {"beamDeform":10000,"beamStrength":2500000},
+          ["tg2l",  "t1ll"],
+          ["tg1l",  "ts1ll"],
+          ["tg1r",  "ts1rr"],
+          ["tg2r",  "t1rr"],
+          ["tg1rr", "ts2rr"],
+          ["tg1ll", "ts2ll"],
+          ["tg2ll", "t2ll"],
+          ["tg2rr", "t2rr"],
+          ["tg2r",  "t2r"],
+          ["tg2l",  "t2l"],
+          {"breakGroup":""},
+          {"disableTriangleBreaking":false},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+            ["id1:",  "id2:",  "id3:"],
+            //tailgate
+            {"groundModel":"metal"},
+            {"group":"covet_boxutility_tailgateouter"},
+            {"dragCoef":6},
+            ["tg1ll", "tg2ll", "tg2l"],
+            ["tg2l",  "tg1l",  "tg1ll"],
+
+            ["tg2rr", "tg1rr", "tg2r"],
+            ["tg1r",  "tg2r",  "tg1rr"],
+
+            ["tg1l",  "tg2l",  "tg2r"],
+            ["tg2r",  "tg1r",  "tg1l"],
+
+            {"dragCoef":0},
+            {"breakGroup":["tailgatelatch","tailgatehinge_a","tailgatehinge_b"]},
+            {"breakGroup":["tailgatehinge_a","tailgatehinge_b"]},
+            {"breakGroup":""},
+            {"dragCoef":0},
+    ],
+},
+}

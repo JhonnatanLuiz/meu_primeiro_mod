@@ -1,0 +1,92 @@
+{
+  "0-100 km/h":12.1,
+  "0-60 mph":11.3,
+  "100-0 km/h":49.7,
+  "60-0 mph":151.3,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.885,
+      -0.431
+    ],
+    [
+      1.23,
+      2.578,
+      1.13
+    ]
+  ],
+  "Braking G":0.791,
+  "Config Type":"Custom",
+  "Configuration":"vehiclesData.covet.3wheel.Configuration",
+  "Description":"vehiclesData.covet.3wheel.Description",
+  "Drag Times":{
+    "time_0_60":11.016500163823,
+    "time_1000":15.016500223428,
+    "time_1_4":18.133500270545,
+    "time_1_8":11.383500169963,
+    "time_330":7.2000001072884,
+    "time_60":2.3005000352859,
+    "velAt_1_4":32.52253777064,
+    "velAt_1_8":26.888805608891
+  },
+  "Drivetrain":"3x3",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "InsuranceClass":"dailyDriver",
+  "Off-Road Score":46,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":7.1812707939816
+    },
+    "performanceIndex":29.784788576546,
+    "power":{
+      "propulsionPowerCombined":99239.406602982
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":1
+    },
+    "time_0_60":11.016500163823,
+    "time_1000":15.016500223428,
+    "time_1_4":18.133500270545,
+    "time_1_8":11.383500169963,
+    "time_330":7.2000001072884,
+    "time_60":2.3005000352859,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Standard",
+      "minPI":21,
+      "name":"C"
+    },
+    "velAt_1_4":32.52253777064,
+    "velAt_1_8":26.888805608891,
+    "weight":1620.9350585938
+  },
+  "Population":2,
+  "Power":134,
+  "PowerPeakRPM":5900,
+  "Propulsion":"ICE",
+  "Region":"northAmerica",
+  "Top Speed":42.431553934722,
+  "Torque":175,
+  "TorquePeakRPM":"4000 - 5250",
+  "Transmission":"Manual",
+  "Weight":1526,
+  "Weight/Power":11.388059701493,
+  "defaultPaintName1":"Scarlet Red",
+  "defaultPaintName2":"White",
+  "defaultPaintName3":"Black",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

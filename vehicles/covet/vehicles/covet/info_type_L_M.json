@@ -1,0 +1,95 @@
+{
+  "0-100 km/h":9.9,
+  "0-100 mph":26.9,
+  "0-120 mph":73.4,
+  "0-200 km/h":72.1,
+  "0-60 mph":9.1,
+  "100-0 km/h":37.7,
+  "100-200 km/h":62.1,
+  "60-0 mph":114.9,
+  "60-100 mph":17.8,
+  "60-120 mph":65.7,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.85,
+      -0.202
+    ],
+    [
+      1.23,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.043,
+  "Config Type":"Factory",
+  "Configuration":"vehiclesData.covet.type_L_M.Configuration",
+  "Description":"vehiclesData.covet.type_L_A.Description",
+  "Drag Times":{
+    "time_0_60":8.4160001240671,
+    "time_1000":13.900000207126,
+    "time_1_4":16.666500248015,
+    "time_1_8":10.600000157952,
+    "time_330":6.8165001012385,
+    "time_60":2.2835000343621,
+    "velAt_1_4":36.848351554556,
+    "velAt_1_8":29.220017730933
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":9.3527936146952
+    },
+    "performanceIndex":40.517475276316,
+    "power":{
+      "propulsionPowerCombined":79761.828245724
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":8.4160001240671,
+    "time_1000":13.900000207126,
+    "time_1_4":16.666500248015,
+    "time_1_8":10.600000157952,
+    "time_330":6.8165001012385,
+    "time_60":2.2835000343621,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Standard",
+      "minPI":21,
+      "name":"C"
+    },
+    "velAt_1_4":36.848351554556,
+    "velAt_1_8":29.220017730933,
+    "weight":1180.7657470703
+  },
+  "Population":2000,
+  "Power":108,
+  "PowerPeakRPM":"6200 - 6900",
+  "Propulsion":"ICE",
+  "Top Speed":57.015529690541,
+  "Torque":130,
+  "TorquePeakRPM":"4050 - 5650",
+  "Transmission":"Manual",
+  "Value":24000,
+  "Weight":1066,
+  "Weight/Power":9.87037037037,
+  "defaultPaintName1":"Shale Green",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.13s_M.vehicleSelectorSubGroup"
+}

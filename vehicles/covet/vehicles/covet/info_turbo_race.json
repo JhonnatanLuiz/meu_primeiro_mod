@@ -1,0 +1,103 @@
+{
+  "0-100 km/h":3.7,
+  "0-100 mph":7,
+  "0-200 km/h":10,
+  "0-60 mph":3.6,
+  "100-0 km/h":26.5,
+  "100-200 km/h":6.2,
+  "60-0 mph":81.3,
+  "60-100 mph":3.3,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.86,
+      -0.218
+    ],
+    [
+      1.23,
+      2.07,
+      1.22
+    ]
+  ],
+  "Braking G":1.481,
+  "Config Type":"Race",
+  "Configuration":"vehiclesData.covet.turbo_race.Configuration",
+  "Description":"vehiclesData.covet.turbo_race.Description",
+  "Drag Times":{
+    "time_0_60":2.951000045985,
+    "time_1000":9.2500001378357,
+    "time_1_4":10.950000163168,
+    "time_1_8":7.2170001082122,
+    "time_330":4.8340000733733,
+    "time_60":1.8510000295937,
+    "velAt_1_4":60.218286515057,
+    "velAt_1_8":47.189170919477
+  },
+  "Drivetrain":"RWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"Turbo",
+  "InsuranceClass":"prestige",
+  "Off-Road Score":33,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "turbocharger":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":11.079656309069
+    },
+    "performanceIndex":91.231717626945,
+    "power":{
+      "propulsionPowerCombined":343698.26273701
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":0,
+      "poweredWheelsRear":2
+    },
+    "time_0_60":2.951000045985,
+    "time_1000":9.2500001378357,
+    "time_1_4":10.950000163168,
+    "time_1_8":7.2170001082122,
+    "time_330":4.8340000733733,
+    "time_60":1.8510000295937,
+    "transmissionStyle":{
+      "sequentialGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Super Sports",
+      "minPI":86,
+      "name":"S"
+    },
+    "velAt_1_4":60.218286515057,
+    "velAt_1_8":47.189170919477,
+    "weight":1166.5323486328
+  },
+  "Population":49,
+  "Power":468,
+  "PowerPeakRPM":"7550 - 8050",
+  "Propulsion":"ICE",
+  "Top Speed":78.758907247646,
+  "Torque":440,
+  "TorquePeakRPM":"6300 - 7750",
+  "Transmission":"Sequential",
+  "Value":140000,
+  "Weight":1086,
+  "Weight/Power":2.320512820513,
+  "Years":{
+    "max":1989,
+    "min":1988
+  },
+  "defaultMultiPaintSetup":{
+    "name":"Turbo Race",
+    "paint1":"Royal Blue",
+    "paint2":"Solar Yellow",
+    "paint3":"Solar Yellow"
+  },
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.13s_M.vehicleSelectorSubGroup"
+}

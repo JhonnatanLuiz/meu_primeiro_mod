@@ -1,0 +1,96 @@
+{
+  "0-100 km/h":10.3,
+  "0-100 mph":26.3,
+  "0-200 km/h":52.9,
+  "0-60 mph":9.7,
+  "100-0 km/h":37.1,
+  "100-200 km/h":42.5,
+  "60-0 mph":113,
+  "60-100 mph":16.5,
+  "BoundingBox":[
+    [
+      -0.68,
+      -1.885,
+      -0.273965
+    ],
+    [
+      1.24,
+      3.575,
+      1.13
+    ]
+  ],
+  "Braking G":1.06,
+  "Config Type":"Custom",
+  "Configuration":"vehiclesData.covet.gamblertruck.Configuration",
+  "Description":"vehiclesData.covet.gamblertruck.Description",
+  "Drag Times":{
+    "time_0_60":8.3165001235902,
+    "time_1000":13.900500208139,
+    "time_1_4":16.617000248283,
+    "time_1_8":10.649500157684,
+    "time_330":6.9165001027286,
+    "time_60":2.4500000365078,
+    "velAt_1_4":37.566673125483,
+    "velAt_1_8":29.647031728517
+  },
+  "Drivetrain":"6x2",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "InsuranceClass":"commercial",
+  "Off-Road Score":34,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":9.0794227412496
+    },
+    "performanceIndex":40.37304213373,
+    "power":{
+      "propulsionPowerCombined":99284.753724257
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":8.3165001235902,
+    "time_1000":13.900500208139,
+    "time_1_4":16.617000248283,
+    "time_1_8":10.649500157684,
+    "time_330":6.9165001027286,
+    "time_60":2.4500000365078,
+    "transmissionStyle":{
+      "automaticGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Standard",
+      "minPI":21,
+      "name":"C"
+    },
+    "velAt_1_4":37.566673125483,
+    "velAt_1_8":29.647031728517,
+    "weight":1307.5133056641
+  },
+  "Population":2,
+  "Power":134,
+  "PowerPeakRPM":5900,
+  "Propulsion":"ICE",
+  "Region":"northAmerica",
+  "Top Speed":59.986669016301,
+  "Torque":175,
+  "TorquePeakRPM":"4000 - 5250",
+  "Transmission":"Automatic",
+  "Weight":1216,
+  "Weight/Power":9.074626865672,
+  "defaultPaintName1":"Light Brown",
+  "defaultPaintName2":"Charcoal",
+  "defaultPaintName3":"Shale Green",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

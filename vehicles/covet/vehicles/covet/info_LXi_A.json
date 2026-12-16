@@ -1,0 +1,92 @@
+{
+  "0-100 km/h":10.6,
+  "0-100 mph":30.7,
+  "0-60 mph":10,
+  "100-0 km/h":37.7,
+  "60-0 mph":115,
+  "60-100 mph":20.6,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.85,
+      -0.2
+    ],
+    [
+      1.23,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.043,
+  "Config Type":"Factory",
+  "Configuration":"vehiclesData.covet.LXi_A.Configuration",
+  "Description":"vehiclesData.covet.LXi_A.Description",
+  "Drag Times":{
+    "time_0_60":9.6670001447201,
+    "time_1000":14.733500219882,
+    "time_1_4":17.633000262082,
+    "time_1_8":11.316500168294,
+    "time_330":7.383500110358,
+    "time_60":2.6505000405014,
+    "velAt_1_4":34.901942152158,
+    "velAt_1_8":28.520086147662
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":8.313645838777
+    },
+    "performanceIndex":33.549490428191,
+    "power":{
+      "propulsionPowerCombined":77110.740614353
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":9.6670001447201,
+    "time_1000":14.733500219882,
+    "time_1_4":17.633000262082,
+    "time_1_8":11.316500168294,
+    "time_330":7.383500110358,
+    "time_60":2.6505000405014,
+    "transmissionStyle":{
+      "automaticGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Standard",
+      "minPI":21,
+      "name":"C"
+    },
+    "velAt_1_4":34.901942152158,
+    "velAt_1_8":28.520086147662,
+    "weight":1171.6131591797
+  },
+  "Population":5000,
+  "Power":104,
+  "PowerPeakRPM":"6000 - 6500",
+  "Propulsion":"ICE",
+  "Region":"northAmerica",
+  "Top Speed":53.843330769705,
+  "Torque":135,
+  "TorquePeakRPM":"3200 - 4750",
+  "Transmission":"Automatic",
+  "Value":21700,
+  "Weight":1056,
+  "Weight/Power":10.153846153846,
+  "defaultPaintName1":"Opal Green",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

@@ -1,0 +1,91 @@
+{
+  "0-100 km/h":14.7,
+  "0-100 mph":58.7,
+  "0-60 mph":13.7,
+  "100-0 km/h":37.7,
+  "60-0 mph":115,
+  "60-100 mph":45,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.85,
+      -0.2
+    ],
+    [
+      1.14,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.043,
+  "Config Type":"Factory",
+  "Configuration":"vehiclesData.covet.13s_M.Configuration",
+  "Description":"vehiclesData.covet.13s_M.Description",
+  "Drag Times":{
+    "time_0_60":13.367000192404,
+    "time_1000":15.893000226468,
+    "time_1_4":19.143000274897,
+    "time_1_8":12.060000170022,
+    "time_330":7.6760001033545,
+    "time_60":2.5200000219047,
+    "velAt_1_4":31.332896985753,
+    "velAt_1_8":25.19569095169
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":8.2530871255178
+    },
+    "performanceIndex":23.60619873145,
+    "power":{
+      "propulsionPowerCombined":49264.874677151
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":13.367000192404,
+    "time_1000":15.893000226468,
+    "time_1_4":19.143000274897,
+    "time_1_8":12.060000170022,
+    "time_330":7.6760001033545,
+    "time_60":2.5200000219047,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Standard",
+      "minPI":21,
+      "name":"C"
+    },
+    "velAt_1_4":31.332896985753,
+    "velAt_1_8":25.19569095169,
+    "weight":1147.1243896484
+  },
+  "Population":5000,
+  "Power":66,
+  "PowerPeakRPM":"4900 - 5800",
+  "Propulsion":"ICE",
+  "Top Speed":47.443153636619,
+  "Torque":105,
+  "TorquePeakRPM":"3150 - 4450",
+  "Transmission":"Manual",
+  "Value":18200,
+  "Weight":1031,
+  "Weight/Power":15.621212121212,
+  "defaultPaintName1":"Fire Red",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.13s_M.vehicleSelectorSubGroup"
+}

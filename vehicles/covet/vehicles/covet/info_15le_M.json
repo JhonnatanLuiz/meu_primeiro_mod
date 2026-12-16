@@ -1,0 +1,94 @@
+{
+  "0-100 km/h":11.4,
+  "0-100 mph":29.9,
+  "0-200 km/h":83.3,
+  "0-60 mph":10.8,
+  "100-0 km/h":37.6,
+  "100-200 km/h":71.9,
+  "60-0 mph":114.7,
+  "60-100 mph":19.1,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.85,
+      -0.2
+    ],
+    [
+      1.23,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.045,
+  "Config Type":"Factory",
+  "Configuration":"vehiclesData.covet.15le_M.Configuration",
+  "Description":"vehiclesData.covet.15le_A.Description",
+  "Drag Times":{
+    "time_0_60":9.2840001396835,
+    "time_1000":14.183500211686,
+    "time_1_4":17.033500254154,
+    "time_1_8":10.833500161767,
+    "time_330":6.9165001027286,
+    "time_60":2.3165000341833,
+    "velAt_1_4":35.461505294504,
+    "velAt_1_8":28.534724095759
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":7.9843353850911
+    },
+    "performanceIndex":36.775310845589,
+    "power":{
+      "propulsionPowerCombined":77154.911383813
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":9.2840001396835,
+    "time_1000":14.183500211686,
+    "time_1_4":17.033500254154,
+    "time_1_8":10.833500161767,
+    "time_330":6.9165001027286,
+    "time_60":2.3165000341833,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Standard",
+      "minPI":21,
+      "name":"C"
+    },
+    "velAt_1_4":35.461505294504,
+    "velAt_1_8":28.534724095759,
+    "weight":1169.4613037109
+  },
+  "Population":5000,
+  "Power":104,
+  "PowerPeakRPM":"6000 - 6500",
+  "Propulsion":"ICE",
+  "Top Speed":56.312369895947,
+  "Torque":135,
+  "TorquePeakRPM":"3200 - 4750",
+  "Transmission":"Manual",
+  "Value":22000,
+  "Weight":1051,
+  "Weight/Power":10.105769230769,
+  "defaultPaintName1":"Champagne",
+  "defaultPaintName2":"Dusted Mica",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.13s_M.vehicleSelectorSubGroup"
+}

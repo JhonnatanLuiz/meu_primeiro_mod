@@ -1,0 +1,96 @@
+{
+  "0-100 km/h":7.3,
+  "0-100 mph":15.5,
+  "0-120 mph":22,
+  "0-60 mph":7,
+  "100-0 km/h":40.1,
+  "60-0 mph":121.6,
+  "60-100 mph":8.5,
+  "60-120 mph":16,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.85,
+      -0.209
+    ],
+    [
+      1.23,
+      2.07,
+      1.85
+    ]
+  ],
+  "Braking G":0.979,
+  "Config Type":"Rally",
+  "Configuration":"vehiclesData.bx.240bx_coupe_rally_gravel.Configuration",
+  "Description":"vehiclesData.covet.rally_gravel.Description",
+  "Drag Times":{
+    "time_0_60":5.1840000785887,
+    "time_1000":11.716500174254,
+    "time_1_4":14.01700020954,
+    "time_1_8":9.0005001351237,
+    "time_330":5.8335000872612,
+    "time_60":2.0670000314713,
+    "velAt_1_4":44.382942242685,
+    "velAt_1_8":35.473636471559
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"NA",
+  "InsuranceClass":"prestige",
+  "Off-Road Score":27,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "naturalAspiration":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":9.204982761992
+    },
+    "performanceIndex":62.869469017198,
+    "power":{
+      "propulsionPowerCombined":139729.52550866
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":5.1840000785887,
+    "time_1000":11.716500174254,
+    "time_1_4":14.01700020954,
+    "time_1_8":9.0005001351237,
+    "time_330":5.8335000872612,
+    "time_60":2.0670000314713,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"Sports",
+      "minPI":41,
+      "name":"B"
+    },
+    "velAt_1_4":44.382942242685,
+    "velAt_1_8":35.473636471559,
+    "weight":1218.4897460938
+  },
+  "Population":20,
+  "Power":189,
+  "PowerPeakRPM":"6700 - 7550",
+  "Propulsion":"ICE",
+  "Region":"northAmerica",
+  "Top Speed":50.942534106955,
+  "Torque":205,
+  "TorquePeakRPM":"5100 - 6750",
+  "Transmission":"Manual",
+  "Value":85000,
+  "Weight":1126,
+  "Weight/Power":5.957671957672,
+  "defaultPaintName1":"White",
+  "defaultPaintName2":"Brilliant Blue",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":true
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

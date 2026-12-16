@@ -1,0 +1,666 @@
+{
+"covet_taillight_R": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right USDM Taillight",
+        "value":110,
+    },
+    "slotType" : "covet_taillight_R",
+    "slots2": [
+        ["name",                           "allowTypes",                "denyTypes", "default",                 "description"],
+        ["covet_taillight_R_reverse_bulb", ["incandescent_white_21W"],  [],          "incandescent_white_21W",  "Right reverse bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"reverselight_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2r", "$nodeX":"tl4r", "$nodeY":"tl1r",
+                "$deformGroup":"taillight_R_break",
+                "$posX":-0.418, "$posY":1.778, "$posZ":0.671,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$lightRange":8,
+                //"$flareScale":0.05,
+                //"$lightBrightness":0.06,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            }
+        }],
+        ["covet_taillight_R_tail_brake_bulb", ["incandescent_red_21W"], [],          "incandescent_red_21W",    "Right tail/brake bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"lowhighBrake_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2r", "$nodeX":"tl4r", "$nodeY":"tl1r",
+                "$deformGroup":"taillight_R_break",
+                "$posX":-0.58, "$posY":1.781, "$posZ":0.658,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$flareScale":0.1,
+                //"$lightBrightness":0.19
+            }
+        }],
+        ["covet_taillight_R_signal_bulb", ["incandescent_amber_21W"],  [],          "incandescent_amber_21W",  "Right rear signal bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"signal_R_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2r", "$nodeX":"tl4r", "$nodeY":"tl1r",
+                "$deformGroup":"taillight_R_break",
+                "$posX":-0.713, "$posY":1.736, "$posZ":0.647,
+                "$rotX":0, "$rotY":0, "$rotZ":-45,
+                //"$lightBrightness":0.34,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds",
+                //"$shadowSoftness":0.1
+            }
+        }],
+        ["covet_taillight_R_sidemarker_bulb", ["incandescent_red_5W"],  [],         "incandescent_red_5W",     "Right rear side marker bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"lowhighbeam_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2r", "$nodeX":"tl4r", "$nodeY":"tl1r",
+                "$deformGroup":"taillight_R_break",
+                "$posX":-0.747, "$posY":1.688, "$posZ":0.647,
+                "$rotX":0, "$rotY":0, "$rotZ":-80
+            }
+        }],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["covet_taillightframe_R", ["covet_taillight_R"]],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"covet_lights", "deformMaterialDamaged":"covet_lights_dmg"},
+         ["covet_taillight_R", ["covet_taillight_R"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"covet_glass", "deformMaterialDamaged":"covet_glass_dmg"},
+         ["covet_taillightglass_R", ["covet_taillight_R"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":""},
+    ],
+    "nodes": [
+         ["id",   "posX", "posY", "posZ"],
+         //--taillight--
+         //right
+         {"selfCollision":true},
+         {"collision":true},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"nodeWeight":0.35},
+         {"group":"covet_taillight_R"},
+         ["tl1r",-0.718,  1.746,  0.705],
+         ["tl2r",-0.728,  1.766,  0.587],
+         ["tl3r",-0.325,  1.793,  0.705],
+         ["tl4r",-0.37,   1.804,  0.587],
+         ["tl5r",-0.76,   1.687,  0.645,  {"selfCollision":false}],
+         {"group":""},
+    ],
+
+    "beams": [
+          ["id1:", "id2:"],
+          //--taillight--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":658940,"beamDamp":18.8},
+          {"beamDeform":7000,"beamStrength":42000},
+          //taillight main shape
+          {"deformGroup":"taillight_R_break", "deformationTriggerRatio":0.05},
+          {"deformLimitExpansion":1.2},
+          ["tl4r", "tl3r"],
+          ["tl2r", "tl1r"],
+          ["tl1r", "tl3r"],
+          ["tl4r", "tl2r"],
+          ["tl2r", "tl3r"],
+          ["tl1r", "tl4r"],
+          ["tl5r", "tl2r"],
+          ["tl5r", "tl1r"],
+          ["tl5r", "tl4r"],
+          ["tl5r", "tl3r"],
+
+          //attach
+          {"deformLimitExpansion":""},
+          {"beamSpring":470940,"beamDamp":18.8},
+          {"beamDeform":2800,"beamStrength":9700},
+          {"breakGroup":"taillight_a_R"},
+          ["tl4r", "r5r"],
+          ["tl3r", "r5r"],
+          ["tl1r", "q8r"],
+          ["tl2r", "q8r"],
+          ["tl4r", "r4r"],
+          ["tl2r", "q10r"],
+          ["tl1r", "q7r"],
+          ["tl2r", "q7r"],
+          ["tl4r", "r3r"],
+          ["tl3r", "r3r"],
+          ["tl1r", "q4r"],
+          {"breakGroup":"taillight_R_supportBeams"},
+          {"deformGroup":"", "deformationTriggerRatio":""},
+
+          //taillight support beams
+          {"beamType":"|SUPPORT", "beamLongBound":4},
+          {"beamSpring":376940,"beamDamp":18.8},
+          {"beamDeform":1400,"beamStrength":231000},
+          //to rear fascsa
+          {"optional":true}
+          ["rp3r", "tl4r"],
+          ["tl1r", "tl4rr"],
+          ["tl5r", "rp4r"],
+          //to tailgate
+          ["tl2r", "t4rr",  {"beamLongBound":12, "breakGroup":["taillight_R_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          ["tl4r", "t4r",   {"beamLongBound":12, "breakGroup":["taillight_R_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          //to body
+          {"optional":false}
+          ["tl3r", "r3r"],
+          ["tl4r", "r3r"],
+          ["tl1r", "q7r"],
+          ["tl2r", "q7r"],
+          ["tl5r", "q4r"],
+          ["tl2r", "q4r"],
+          {"breakGroup":""},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.2},
+    ],
+    "triangles": [
+            ["id1:", "id2:", "id3:"],
+            //right taillight
+            {"groundModel":"plastic"},
+            {"group":"covet_taillight_R"},
+            {"dragCoef":6.56},
+            ["tl3r", "tl4r", "tl2r"],
+            ["tl2r", "tl1r", "tl3r"],
+            ["tl1r", "tl2r", "tl5r"],
+            ["tl3r", "tl1r", "tl5r"],
+            ["tl4r", "tl5r", "tl2r"],
+            ["tl3r", "tl5r", "tl4r"],
+            {"group":""},
+    ],
+},
+"covet_taillight_L": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left USDM Taillight",
+        "value":110,
+    },
+    "slotType" : "covet_taillight_L",
+    "slots2": [
+        ["name",                           "allowTypes",                "denyTypes", "default",                 "description"],
+        ["covet_taillight_L_reverse_bulb", ["incandescent_white_21W"],  [],          "incandescent_white_21W",  "Left reverse bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"reverselight_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2l", "$nodeX":"tl4l", "$nodeY":"tl1l",
+                "$deformGroup":"taillight_L_break",
+                "$posX":0.409, "$posY":1.778, "$posZ":0.671,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$lightRange":8,
+                //"$flareScale":0.05,
+                //"$lightBrightness":0.06,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            }
+        }],
+        ["covet_taillight_L_tail_brake_bulb", ["incandescent_red_21W"], [],          "incandescent_red_21W",    "Left tail/brake bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"lowhighBrake_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2l", "$nodeX":"tl4l", "$nodeY":"tl1l",
+                "$deformGroup":"taillight_L_break",
+                "$posX":0.573, "$posY":1.781, "$posZ":0.658,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$flareScale":0.1,
+                //"$lightBrightness":0.19
+            }
+        }],
+        ["covet_taillight_L_signal_bulb", ["incandescent_amber_21W"],  [],          "incandescent_amber_21W",  "Left rear signal bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"signal_L_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2l", "$nodeX":"tl4l", "$nodeY":"tl1l",
+                "$deformGroup":"taillight_L_break",
+                "$posX":0.707, "$posY":1.736, "$posZ":0.647,
+                "$rotX":0, "$rotY":0, "$rotZ":45,
+                //"$lightBrightness":0.34,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds",
+                //"$shadowSoftness":0.1
+            }
+        }],
+        ["covet_taillight_L_sidemarker_bulb", ["incandescent_red_5W"],  [],         "incandescent_red_5W",     "Left rear side marker bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"lowhighbeam_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2l", "$nodeX":"tl4l", "$nodeY":"tl1l",
+                "$deformGroup":"taillight_L_break",
+                "$posX":0.747, "$posY":1.688, "$posZ":0.647,
+                "$rotX":0, "$rotY":0, "$rotZ":80
+            }
+        }],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["covet_taillightframe_L", ["covet_taillight_L"]],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"covet_lights", "deformMaterialDamaged":"covet_lights_dmg"},
+         ["covet_taillight_L", ["covet_taillight_L"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"covet_glass", "deformMaterialDamaged":"covet_glass_dmg"},
+         ["covet_taillightglass_L", ["covet_taillight_L"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":""},
+    ],
+    "nodes": [
+         ["id",   "posX", "posY", "posZ"],
+         //--taillight--
+         //right
+         {"selfCollision":true},
+         {"collision":true},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"nodeWeight":0.35},
+         {"group":"covet_taillight_L"},
+         ["tl1l", 0.7058, 1.746,  0.705],
+         ["tl2l", 0.728,  1.766,  0.587],
+         ["tl3l", 0.325,  1.793,  0.705],
+         ["tl4l", 0.37,   1.804,  0.587],
+         ["tl5l", 0.76,   1.687,  0.645,  {"selfCollision":false}],
+         {"group":""},
+    ],
+
+    "beams": [
+          ["id1:", "id2:"],
+          //--taillight--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":658940,"beamDamp":18.8},
+          {"beamDeform":7000,"beamStrength":42000},
+          //taillight main shape
+          {"deformGroup":"taillight_L_break", "deformationTriggerRatio":0.05},
+          {"deformLimitExpansion":1.2},
+          ["tl4l", "tl3l"],
+          ["tl2l", "tl1l"],
+          ["tl1l", "tl3l"],
+          ["tl4l", "tl2l"],
+          ["tl2l", "tl3l"],
+          ["tl1l", "tl4l"],
+          ["tl5l", "tl2l"],
+          ["tl5l", "tl1l"],
+          ["tl5l", "tl4l"],
+          ["tl5l", "tl3l"],
+
+          //attach
+          {"deformLimitExpansion":""},
+          {"beamSpring":470940,"beamDamp":18.8},
+          {"beamDeform":2800,"beamStrength":9700},
+          {"breakGroup":"taillight_a_L"},
+          ["tl4l", "r5l"],
+          ["tl3l", "r5l"],
+          ["tl1l", "q8l"],
+          ["tl2l", "q8l"],
+          ["tl4l", "r4l"],
+          ["tl2l", "q10l"],
+          ["tl1l", "q7l"],
+          ["tl2l", "q7l"],
+          ["tl4l", "r3l"],
+          ["tl3l", "r3l"],
+          ["tl1l", "q4l"],
+          {"breakGroup":"taillight_L_supportBeams"},
+          {"deformGroup":"", "deformationTriggerRatio":""},
+
+          //taillight support beams
+          {"beamType":"|SUPPORT", "beamLongBound":4},
+          {"beamSpring":376940,"beamDamp":18.8},
+          {"beamDeform":1400,"beamStrength":231000},
+          //to rear fascsa
+          {"optional":true}
+          ["rp3l", "tl4l"],
+          ["tl1l", "tl4ll"],
+          ["tl5l", "rp4l"],
+          //to tailgate
+          ["tl2l", "t4ll",  {"beamLongBound":12, "breakGroup":["taillight_L_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          ["tl4l", "t4l",   {"beamLongBound":12, "breakGroup":["taillight_L_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          //to body
+          {"optional":false}
+          ["tl3l", "r3l"],
+          ["tl4l", "r3l"],
+          ["tl1l", "q7l"],
+          ["tl2l", "q7l"],
+          ["tl5l", "q4l"],
+          ["tl2l", "q4l"],
+          {"breakGroup":""},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.2},
+    ],
+    "triangles": [
+            ["id1:", "id2:", "id3:"],
+            //right taillight
+            {"groundModel":"plastic"},
+            {"group":"covet_taillight_L"},
+            {"dragCoef":6.56},
+            ["tl4l", "tl3l", "tl2l"],
+            ["tl1l", "tl2l", "tl3l"],
+            ["tl2l", "tl1l", "tl5l"],
+            ["tl1l", "tl3l", "tl5l"],
+            ["tl5l", "tl4l", "tl2l"],
+            ["tl5l", "tl3l", "tl4l"],
+            {"group":""},
+    ],
+},
+"covet_taillight_R_jdm": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Right JDM Taillight",
+        "value":110,
+    },
+    "slotType" : "covet_taillight_R",
+    "slots2": [
+        ["name",                               "allowTypes",                "denyTypes", "default",                 "description"],
+        ["covet_taillight_R_jdm_reverse_bulb", ["incandescent_white_21W"],  [],          "incandescent_white_21W",  "Right reverse bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"reverselight_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2r", "$nodeX":"tl4r", "$nodeY":"tl1r",
+                "$deformGroup":"taillight_R_break",
+                "$posX":-0.409, "$posY":1.778, "$posZ":0.671,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$lightRange":8,
+                //"$flareScale":0.05,
+                //"$lightBrightness":0.06,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            }
+        }],
+        ["covet_taillight_R_jdm_tail_brake_bulb", ["incandescent_red_21W"], [],          "incandescent_red_21W",    "Right tail/brake bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"lowhighBrake_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2r", "$nodeX":"tl4r", "$nodeY":"tl1r",
+                "$deformGroup":"taillight_R_break",
+                "$posX":-0.573, "$posY":1.781, "$posZ":0.658,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$flareScale":0.1,
+                //"$lightBrightness":0.19
+            }
+        }],
+        ["covet_taillight_R_jdm_signal_bulb", ["incandescent_amber_21W"],  [],          "incandescent_amber_21W",  "Right rear signal bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"signal_R_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2r", "$nodeX":"tl4r", "$nodeY":"tl1r",
+                "$deformGroup":"taillight_R_break",
+                "$posX":-0.707, "$posY":1.736, "$posZ":0.647,
+                "$rotX":0, "$rotY":0, "$rotZ":-45,
+                //"$lightBrightness":0.34,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds",
+                //"$shadowSoftness":0.1
+            }
+        }],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["covet_taillightframe_R", ["covet_taillight_R"]],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"covet_lights", "deformMaterialDamaged":"covet_lights_dmg"},
+         ["covet_taillight_R_jdm", ["covet_taillight_R"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":"taillight_R_break", "deformMaterialBase":"covet_glass", "deformMaterialDamaged":"covet_glass_dmg"},
+         ["covet_taillightglass_R_jdm", ["covet_taillight_R"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":""},
+    ],
+    "nodes": [
+         ["id",   "posX", "posY", "posZ"],
+         //--taillight--
+         //right
+         {"selfCollision":true},
+         {"collision":true},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"nodeWeight":0.35},
+         {"group":"covet_taillight_R"},
+         ["tl1r",-0.7058, 1.746,  0.705],
+         ["tl2r",-0.728,  1.766,  0.587],
+         ["tl3r",-0.325,  1.793,  0.705],
+         ["tl4r",-0.37,   1.804,  0.587],
+         ["tl5r",-0.76,   1.687,  0.645,  {"selfCollision":false}],
+         {"group":""},
+    ],
+
+    "beams": [
+          ["id1:", "id2:"],
+          //--taillight--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":658940,"beamDamp":18.8},
+          {"beamDeform":7000,"beamStrength":42000},
+          //taillight main shape
+          {"deformGroup":"taillight_R_break", "deformationTriggerRatio":0.05},
+          {"deformLimitExpansion":1.2},
+          ["tl4r", "tl3r"],
+          ["tl2r", "tl1r"],
+          ["tl1r", "tl3r"],
+          ["tl4r", "tl2r"],
+          ["tl2r", "tl3r"],
+          ["tl1r", "tl4r"],
+          ["tl5r", "tl2r"],
+          ["tl5r", "tl1r"],
+          ["tl5r", "tl4r"],
+          ["tl5r", "tl3r"],
+
+          //attach
+          {"deformLimitExpansion":""},
+          {"beamSpring":470940,"beamDamp":18.8},
+          {"beamDeform":2800,"beamStrength":9700},
+          {"breakGroup":"taillight_a_R"},
+          ["tl4r", "r5r"],
+          ["tl3r", "r5r"],
+          ["tl1r", "q8r"],
+          ["tl2r", "q8r"],
+          ["tl4r", "r4r"],
+          ["tl2r", "q10r"],
+          ["tl1r", "q7r"],
+          ["tl2r", "q7r"],
+          ["tl4r", "r3r"],
+          ["tl3r", "r3r"],
+          ["tl1r", "q4r"],
+          {"breakGroup":"taillight_R_supportBeams"},
+          {"deformGroup":"", "deformationTriggerRatio":""},
+
+          //taillight support beams
+          {"beamType":"|SUPPORT", "beamLongBound":4},
+          {"beamSpring":376940,"beamDamp":18.8},
+          {"beamDeform":1400,"beamStrength":231000},
+          //to rear fascsa
+          {"optional":true}
+          ["rp3r", "tl4r"],
+          ["tl1r", "tl4rr"],
+          ["tl5r", "rp4r"],
+          //to tailgate
+          ["tl2r", "t4rr",  {"beamLongBound":12, "breakGroup":["taillight_R_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          ["tl4r", "t4r",   {"beamLongBound":12, "breakGroup":["taillight_R_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          //to body
+          {"optional":false}
+          ["tl3r", "r3r"],
+          ["tl4r", "r3r"],
+          ["tl1r", "q7r"],
+          ["tl2r", "q7r"],
+          ["tl5r", "q4r"],
+          ["tl2r", "q4r"],
+          {"breakGroup":""},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.2},
+    ],
+    "triangles": [
+            ["id1:", "id2:", "id3:"],
+            //right taillight
+            {"groundModel":"plastic"},
+            {"group":"covet_taillight_R"},
+            {"dragCoef":6.56},
+            ["tl3r", "tl4r", "tl2r"],
+            ["tl2r", "tl1r", "tl3r"],
+            ["tl1r", "tl2r", "tl5r"],
+            ["tl3r", "tl1r", "tl5r"],
+            ["tl4r", "tl5r", "tl2r"],
+            ["tl3r", "tl5r", "tl4r"],
+            {"group":""},
+    ],
+},
+"covet_taillight_L_jdm": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Left JDM Taillight",
+        "value":110,
+    },
+    "slotType" : "covet_taillight_L",
+    "slots2": [
+        ["name",                               "allowTypes",                "denyTypes", "default",                 "description"],
+        ["covet_taillight_L_jdm_reverse_bulb", ["incandescent_white_21W"],  [],          "incandescent_white_21W",  "Left reverse bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"reverselight_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2l", "$nodeX":"tl4l", "$nodeY":"tl1l",
+                "$deformGroup":"taillight_L_break",
+                "$posX":0.409, "$posY":1.778, "$posZ":0.671,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$lightRange":8,
+                //"$flareScale":0.05,
+                //"$lightBrightness":0.06,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds"
+            }
+        }],
+        ["covet_taillight_L_jdm_tail_brake_bulb", ["incandescent_red_21W"], [],          "incandescent_red_21W",    "Left tail/brake bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"lowhighBrake_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2l", "$nodeX":"tl4l", "$nodeY":"tl1l",
+                "$deformGroup":"taillight_L_break",
+                "$posX":0.573, "$posY":1.781, "$posZ":0.658,
+                "$rotX":0, "$rotY":0, "$rotZ":0,
+                //"$flareScale":0.1,
+                //"$lightBrightness":0.19
+            }
+        }],
+        ["covet_taillight_L_jdm_signal_bulb", ["incandescent_amber_21W"],  [],          "incandescent_amber_21W",  "Left rear signal bulb",
+        {
+            "coreSlot":true,
+            "variables":{
+                "$electric":"signal_L_filament",
+                "$shadowEnable":1,
+                "$nodeRef":"tl2l", "$nodeX":"tl4l", "$nodeY":"tl1l",
+                "$deformGroup":"taillight_L_break",
+                "$posX":0.707, "$posY":1.736, "$posZ":0.647,
+                "$rotX":0, "$rotY":0, "$rotZ":45,
+                //"$lightBrightness":0.34,
+                //"$cookieName":"art/special/BNG_light_cookie_headlight.dds",
+                //"$shadowSoftness":0.1
+            }
+        }],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["covet_taillightframe_L", ["covet_taillight_L"]],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"covet_lights", "deformMaterialDamaged":"covet_lights_dmg"},
+         ["covet_taillight_L_jdm", ["covet_taillight_L"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":"taillight_L_break", "deformMaterialBase":"covet_glass", "deformMaterialDamaged":"covet_glass_dmg"},
+         ["covet_taillightglass_L_jdm", ["covet_taillight_L"],[]{"deformSound":"event:>Destruction>Vehicle>Glass>extglassbreaksound4", "deformVolume":0.5}],
+         {"deformGroup":""},
+    ],
+    "nodes": [
+         ["id",   "posX", "posY", "posZ"],
+         //--taillight--
+         //right
+         {"selfCollision":true},
+         {"collision":true},
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"nodeWeight":0.35},
+         {"group":"covet_taillight_L"},
+         ["tl1l", 0.7058, 1.746,  0.705],
+         ["tl2l", 0.728,  1.766,  0.587],
+         ["tl3l", 0.325,  1.793,  0.705],
+         ["tl4l", 0.37,   1.804,  0.587],
+         ["tl5l", 0.76,   1.687,  0.645,  {"selfCollision":false}],
+         {"group":""},
+    ],
+
+    "beams": [
+          ["id1:", "id2:"],
+          //--taillight--
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"beamSpring":658940,"beamDamp":18.8},
+          {"beamDeform":7000,"beamStrength":42000},
+          //taillight main shape
+          {"deformGroup":"taillight_L_break", "deformationTriggerRatio":0.05},
+          {"deformLimitExpansion":1.2},
+          ["tl4l", "tl3l"],
+          ["tl2l", "tl1l"],
+          ["tl1l", "tl3l"],
+          ["tl4l", "tl2l"],
+          ["tl2l", "tl3l"],
+          ["tl1l", "tl4l"],
+          ["tl5l", "tl2l"],
+          ["tl5l", "tl1l"],
+          ["tl5l", "tl4l"],
+          ["tl5l", "tl3l"],
+
+          //attach
+          {"deformLimitExpansion":""},
+          {"beamSpring":470940,"beamDamp":18.8},
+          {"beamDeform":2800,"beamStrength":9700},
+          {"breakGroup":"taillight_a_L"},
+          ["tl4l", "r5l"],
+          ["tl3l", "r5l"],
+          ["tl1l", "q8l"],
+          ["tl2l", "q8l"],
+          ["tl4l", "r4l"],
+          ["tl2l", "q10l"],
+          ["tl1l", "q7l"],
+          ["tl2l", "q7l"],
+          ["tl4l", "r3l"],
+          ["tl3l", "r3l"],
+          ["tl1l", "q4l"],
+          {"breakGroup":"taillight_L_supportBeams"},
+          {"deformGroup":"", "deformationTriggerRatio":""},
+
+          //taillight support beams
+          {"beamType":"|SUPPORT", "beamLongBound":4},
+          {"beamSpring":376940,"beamDamp":18.8},
+          {"beamDeform":1400,"beamStrength":231000},
+          //to rear fascsa
+          {"optional":true}
+          ["rp3l", "tl4l"],
+          ["tl1l", "tl4ll"],
+          ["tl5l", "rp4l"],
+          //to tailgate
+          ["tl2l", "t4ll",  {"beamLongBound":12, "breakGroup":["taillight_L_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          ["tl4l", "t4l",   {"beamLongBound":12, "breakGroup":["taillight_L_supportBeams","tailgate_supportBeams"], "breakGroupType":1}],
+          //to body
+          {"optional":false}
+          ["tl3l", "r3l"],
+          ["tl4l", "r3l"],
+          ["tl1l", "q7l"],
+          ["tl2l", "q7l"],
+          ["tl5l", "q4l"],
+          ["tl2l", "q4l"],
+          {"breakGroup":""},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          {"deformLimitExpansion":1.2},
+    ],
+    "triangles": [
+            ["id1:", "id2:", "id3:"],
+            //right taillight
+            {"groundModel":"plastic"},
+            {"group":"covet_taillight_L"},
+            {"dragCoef":6.56},
+            ["tl4l", "tl3l", "tl2l"],
+            ["tl1l", "tl2l", "tl3l"],
+            ["tl2l", "tl1l", "tl5l"],
+            ["tl1l", "tl3l", "tl5l"],
+            ["tl5l", "tl4l", "tl2l"],
+            ["tl5l", "tl3l", "tl4l"],
+            {"group":""},
+    ],
+},
+}

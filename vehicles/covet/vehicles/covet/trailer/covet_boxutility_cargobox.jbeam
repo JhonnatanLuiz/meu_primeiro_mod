@@ -1,0 +1,80 @@
+{
+    "covet_boxutility_load_cargo_load_box_2XL": {
+        "information":{
+            "authors":"BeamNG",
+            "name":"2x Cargo Box XL Slot",
+            "value":0,
+        },
+        "slotType" : "covet_boxutility_load",
+        "slots2":[
+            ["name",                      "allowTypes",                  "denyTypes", "default",                   "description"],
+            ["cargo_load_box_XL_A_90deg", ["cargo_load_box_XL_A_90deg"], [],          "cargo_load_box_XL_A_90deg", "Box A Type",  {"coreSlot":true,"nodeMove":{"x":0.00, "y":-0.3, "z":0.54},"variables":{"$dragCoef":10}}],
+            ["cargo_load_box_XL_B_90deg", ["cargo_load_box_XL_B_90deg"], [],          "cargo_load_box_XL_B_90deg", "Box B Type",  {"coreSlot":true,"nodeMove":{"x":0.00, "y": 1.0, "z":0.54},"variables":{"$dragCoef":10}}],
+        ],
+        "flexbodies": [
+            ["mesh", "[group]:", "nonFlexMaterials"],
+            {"deformGroup":"boxutility_load_b1_Strap","deformMaterialBase":"woodplanks","deformMaterialDamaged":"invis"},
+            ["woodplanks_straps_boxutility_small", ["box_A", "boxutility"],[],{"pos":{"x":0.0, "y":-0.3, "z":0.54}, "rot":{"x":0, "y":0, "z":0}, "scale":{"x":1.0, "y":0.6, "z":1.02}}],
+            {"deformGroup":"boxutility_load_b2_Strap","deformMaterialBase":"woodplanks","deformMaterialDamaged":"invis"},
+            ["woodplanks_straps_boxutility_small", ["box_B", "boxutility"],[],{"pos":{"x":0.0, "y": 1.0, "z":0.54}, "rot":{"x":0, "y":0, "z":0}, "scale":{"x":1.0, "y":0.6, "z":1.02}}],
+            {"deformGroup":""},
+       ],
+       "beams": [
+           ["id1:",     "id2:"],
+           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+
+           {"beamSpring":1501000,"beamDamp":30},
+           {"beamDeform":35000,"beamStrength":35000},
+           {"breakGroup":"boxutility_load_b1_Strap"}
+           {"deformGroup":"boxutility_load_b1_Strap"}
+           ["box_A_15", "t17ll"],
+           ["box_A_15", "t16ll"],
+           ["box_A_15", "t14ll"],
+           ["box_A_14", "t17ll"],
+           ["box_A_14", "t16ll"],
+           ["box_A_14", "t14ll"],
+           ["box_A_0",  "t17ll"],
+           ["box_A_0",  "t16ll"],
+           ["box_A_0",  "t14ll"],
+
+           ["box_A_2",  "t17rr"],
+           ["box_A_2",  "t16rr"],
+           ["box_A_2",  "t14rr"],
+           ["box_A_12", "t17rr"],
+           ["box_A_12", "t16rr"],
+           ["box_A_12", "t14rr"],
+           ["box_A_9",  "t17rr"],
+           ["box_A_9",  "t16rr"],
+           ["box_A_9",  "t14rr"],
+
+           //2nd Largebox Strap
+           {"beamSpring":1501000,"beamDamp":30},
+           {"beamDeform":35000,"beamStrength":35000},
+           {"breakGroup":"boxutility_load_b2_Strap"}
+           {"deformGroup":"boxutility_load_b2_Strap"}
+           ["box_B_15", "t11ll"],
+           ["box_B_15", "t12ll"],
+           ["box_B_15", "t1ll"],
+           ["box_B_14", "t11ll"],
+           ["box_B_14", "t12ll"],
+           ["box_B_14", "t1ll"],
+           ["box_B_0",  "t11ll"],
+           ["box_B_0",  "t12ll"],
+           ["box_B_0",  "t1ll"],
+
+           ["box_B_2",  "t11rr"],
+           ["box_B_2",  "t12rr"],
+           ["box_B_2",  "t1rr"],
+           ["box_B_12", "t11rr"],
+           ["box_B_12", "t12rr"],
+           ["box_B_12", "t1rr"],
+           ["box_B_9",  "t11rr"],
+           ["box_B_9",  "t12rr"],
+           ["box_B_9",  "t1rr"],
+
+           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+           {"breakGroup":""}
+           {"deformGroup":""}
+       ],
+    }
+    }

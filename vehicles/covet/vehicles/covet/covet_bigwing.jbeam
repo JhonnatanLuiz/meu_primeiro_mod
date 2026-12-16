@@ -1,0 +1,248 @@
+{
+"covet_bigwing_03b": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND GTC Adjustable Wing",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Nomi"
+            }
+        },
+        "value":2650,
+    },
+    "slotType" : "covet_spoiler",
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["bigwing_03a_a", ["covet_wing_a"],[],{"pos":{"x":0,"y":-0.474,"z":0.247},"scale":{"x":1,"y":1,"z":1}}],
+         ["bigwing_03b_b", ["covet_body"],[],{"pos":{"x":0,"y":-0.498,"z":0.285},"rot":{"x":-1,"y":0,"z":0}}],
+         ["bigwing_03b_c", ["covet_body"],[],{"pos":{"x":0,"y":-0.498,"z":0.285},"rot":{"x":-1,"y":0,"z":0}}],
+         ["bigwing_03b_d", ["covet_wing_strut"],[],{"pos":{"x":0,"y":-0.474,"z":0.247},"rot":{"x":0.0,"y":0,"z":0}}],
+         ["bigwing_03b_e", ["covet_wing_strut"],[],{"pos":{"x":0,"y":-0.474,"z":0.247},"rot":{"x":0.0,"y":0,"z":0}}],
+         ["bigwing_03b_d_upper", ["covet_wing_strut"],[],{"pos":{"x":0,"y":-0.474,"z":0.247},"rot":{"x":0.0,"y":0,"z":0}}],
+         ["bigwing_03b_e_upper", ["covet_wing_strut"],[],{"pos":{"x":0,"y":-0.474,"z":0.247},"rot":{"x":0.0,"y":0,"z":0}}],
+    ],
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+        ["$spoiler_angle_R", "range", "Degrees", "Chassis", 10, 5, 20, "Rear Wing Angle", "Angle of attack of the rear wing", {"stepDis":0.5}],
+    ],
+    "tailgateCoupler":{
+        "$+openForceMagnitude": 5,
+        "$+closeForceMagnitude": -25,
+    }
+    "nodes": [
+         ["id",      "posX", "posY", "posZ"],
+         //--TRUNK--
+         {"nodeMaterial":"|NM_PLASTIC"},
+         {"frictionCoef":0.5},
+         {"group":"covet_wing_b"},
+         {"collision":true},
+         {"nodeWeight":0.5},
+         //{"selfCollision":false},
+         {"selfCollision":true},
+
+         //left wing support upper
+         ["sp3l",    0.15,   1.350,  1.353],
+         {"group":"covet_wing_c"},
+
+         //right wing support upper
+         ["sp3r",   -0.15,   1.350,  1.353],
+
+         //wing
+         {"nodeWeight":0.3},
+         {"group":"covet_wing_a"},
+
+         ["wing1rr",-0.73,   1.27,   1.39],
+         ["wing1r", -0.17,   1.3,    1.38],
+         ["wing1l",  0.17,   1.3,    1.38],
+         ["wing1ll", 0.73,   1.27,   1.39],
+
+         ["wing2ll", 0.73,   1.58,   1.46],
+         ["wing2l",  0.17,   1.56,   1.44,   {"group":["covet_wing_a","covet_wing_strut"]}],
+         ["wing2r", -0.17,   1.56,   1.44,   {"group":["covet_wing_a","covet_wing_strut"]}],
+         ["wing2rr",-0.73,   1.58,   1.46],
+
+         ["wing3rr",-0.73,   1.27,   1.32],
+         ["wing3ll", 0.73,   1.27,   1.32],
+         ["wing4rr",-0.73,   1.56,   1.31],
+         ["wing4ll", 0.73,   1.56,   1.31],
+
+         {"group":""},
+         {"collision":false},
+         {"selfCollision":false},
+         ["wing4",   0.0,    1.44,   1.22],
+
+         {"group":""},
+    ],
+     "beams": [
+          ["id1:",    "id2:"],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+          //wing rigidifier
+          {"beamSpring":501000,"beamDamp":20},
+          {"beamDeform":2000,"beamStrength":30000},
+          ["wing4",   "wing2l"],
+          ["wing4",   "wing2ll"],
+          ["wing4",   "wing1l"],
+          ["wing4",   "wing1ll"],
+          ["wing4",   "wing2r"],
+          ["wing4",   "wing2rr"],
+          ["wing4",   "wing1r"],
+          ["wing4",   "wing1rr"],
+
+          //wing support to body
+          {"beamSpring":801000,"beamDamp":50},
+          {"beamDeform":5000,"beamStrength":"FLT_MAX"},
+          ["sp3l",    "rf4l"],
+          ["sp3l",    "rf4"],
+          ["sp3l",    "rf3"],
+          ["sp3l",    "rf3l"],
+          ["sp3l",    "p5l"],
+          ["sp3l",    "p6l"],
+
+          ["sp3r",    "rf4r"],
+          ["sp3r",    "rf4"],
+          ["sp3r",    "rf3"],
+          ["sp3r",    "rf3r"],
+          ["sp3r",    "p5r"],
+          ["sp3r",    "p6r"],
+
+          //wing main shape
+          {"beamSpring":301000,"beamDamp":20},
+          {"beamDeform":8000,"beamStrength":20000},
+          ["wing1r",  "wing1l"],
+          ["wing2r",  "wing2l"],
+          ["wing1rr", "wing1r"],
+          ["wing2rr", "wing2r"],
+          ["wing1ll", "wing1l"],
+          ["wing2ll", "wing2l"],
+          ["wing1r",  "wing2r"],
+          ["wing1l",  "wing2l"],
+          ["wing1rr", "wing2rr"],
+          ["wing1ll", "wing2ll"],
+          ["wing1r",  "wing2l"],
+          ["wing1l",  "wing2r"],
+          ["wing1rr", "wing2r"],
+          ["wing1r",  "wing2rr"],
+          ["wing1l",  "wing2ll"],
+          ["wing1ll", "wing2l"],
+
+          //wing rigidifier
+          {"beamSpring":201000,"beamDamp":20},
+          ["wing1rr", "wing1l"],
+          ["wing2rr", "wing2l"],
+          ["wing1ll", "wing1r"],
+          ["wing2ll", "wing2r"],
+
+          //wing end plates
+          {"beamSpring":301000,"beamDamp":20},
+          ["wing4rr", "wing3rr"],
+          ["wing3rr", "wing1rr"],
+          ["wing4rr", "wing2rr"],
+          ["wing4rr", "wing1rr"],
+          ["wing3rr", "wing2rr"],
+
+          ["wing4ll", "wing3ll"],
+          ["wing3ll", "wing1ll"],
+          ["wing4ll", "wing2ll"],
+          ["wing4ll", "wing1ll"],
+          ["wing3ll", "wing2ll"],
+
+          //end plate stiffener
+          ["wing3rr", "wing1r"],
+          ["wing4rr", "wing2r"],
+
+          ["wing3ll", "wing1l"],
+          ["wing4ll", "wing2l"],
+
+          ["wing3rr", "wing2r"],
+          ["wing4rr", "wing1r"],
+
+          ["wing3ll", "wing2l"],
+          ["wing4ll", "wing1l"],
+
+          //support to wing attach
+          {"breakGroup":"spoiler_R"},
+          {"beamSpring":501000,"beamDamp":20},
+          {"beamDeform":5000,"beamStrength":6000},
+          ["wing1r",  "sp3r"],
+          ["sp3r",    "wing2r"],
+          ["sp3r",    "wing2rr"],
+          ["sp3r",    "wing1rr"],
+          ["sp3r",    "wing1l"],
+          ["sp3r",    "wing2l"],
+          ["wing4",   "sp3l"],
+
+          {"breakGroup":"spoiler_L"},
+          ["wing1l",  "sp3l"],
+          ["sp3l",    "wing2l"],
+          ["sp3l",    "wing2ll"],
+          ["sp3l",    "wing1ll"],
+          ["sp3l",    "wing1r"],
+          ["sp3l",    "wing2r"],
+          ["wing4",   "sp3r"],
+
+          //wing to trunk damp
+          {"beamSpring":0,"beamDamp":10},
+          {"beamDeform":4800,"beamStrength":5600},
+          {"breakGroup":"spoiler_trunk"},
+          ["t2ll",    "wing1ll"],
+          ["t2ll",    "wing2ll"],
+          ["t2rr",    "wing1rr"],
+          ["t2rr",    "wing2rr"],
+          {"breakGroup":"spoiler_L"},
+          ["rf3l",    "wing4ll"],
+          {"breakGroup":"spoiler_R"},
+          ["rf3r",    "wing4rr"],
+
+          //height-adjustable struts
+          {"beamSpring":501000,"beamDamp":20},
+          {"beamDeform":5000,"beamStrength":10000},
+          {"breakGroup":"spoiler_trunk"},
+          ["t3r",     "wing2r",  {"beamPrecompression":"$=$spoiler_angle_R/150+0.912","beamPrecompressionTime":0.5}],
+          ["t3l",     "wing2l",  {"beamPrecompression":"$=$spoiler_angle_R/150+0.912","beamPrecompressionTime":0.5}],
+          {"beamPrecompression":1},
+          {"breakGroup":""},
+
+          //support beams
+          {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
+          {"beamSpring":201000,"beamDamp":25},
+          {"beamDeform":5000,"beamStrength":50000},
+          {"beamPrecompression":0.95},
+          ["wing2l",  "t3r"],
+          ["t3l",     "wing2r"],
+
+          {"beamPrecompression":0.75},
+          ["wing1l",  "t3r"],
+          ["wing1r",  "t3l"],
+          //rear wing nodes to roof nodes to limit hatch opening
+          {"beamDeform":15000,"beamStrength":8000},
+          {"beamPrecompression":0.95},
+          {"breakGroup":"spoiler_R"},
+          ["wing2r",  "rf3"],
+          {"breakGroup":"spoiler_L"},
+          ["wing2l",  "rf3"],
+          {"breakGroup":""},
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "triangles": [
+        ["id1:",    "id2:",    "id3:"],
+        {"dragCoef":30},
+        {"groundModel":"plastic"},
+        ["wing1ll", "wing2ll", "wing1l",  {"liftCoef":60, "stallAngle":0.55}],
+        ["wing2ll", "wing2l",  "wing1l",  {"liftCoef":60, "stallAngle":0.55}],
+
+        ["wing2r",  "wing1r",  "wing1l",  {"liftCoef":60, "stallAngle":0.55}],
+        ["wing1l",  "wing2l",  "wing2r",  {"liftCoef":60, "stallAngle":0.55}],
+
+        ["wing1r",  "wing2r",  "wing2rr", {"liftCoef":60, "stallAngle":0.55}],
+        ["wing1r",  "wing2rr", "wing1rr", {"liftCoef":60, "stallAngle":0.55}],
+
+        //side
+        ["wing2ll", "wing1ll", "wing3ll", {"liftCoef":30}],
+        ["wing2ll", "wing3ll", "wing4ll", {"liftCoef":30}],
+        ["wing2rr", "wing3rr", "wing1rr", {"liftCoef":30}],
+        ["wing2rr", "wing4rr", "wing3rr", {"liftCoef":30}],
+
+        ["sp3l",    "rf4",     "sp3r",    {"triangleType":"NONCOLLIDABLE"}],
+    ],
+},
+}

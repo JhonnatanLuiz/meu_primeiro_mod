@@ -1,0 +1,187 @@
+{
+"covet_steer": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Steering Wheel",
+        "value":180,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",        "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "covet_steer",  "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_sport": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Sport Steering Wheel",
+        "value":350,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",        "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation",         "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "covet_steer_sport",  "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_01a": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Mod.301 Racing Wheel",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Nomi"
+            }
+        },
+        "value":310,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_01a", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_02a": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Mod.307 Racing Wheel",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Nomi"
+            }
+        },
+        "value":330,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_02a", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_02b": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Mod.307R Racing Wheel",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Nomi"
+            }
+        },
+        "value":330,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_02b", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_02c": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Mod.207R Drift Wheel",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Nomi"
+            }
+        },
+        "value":250,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_02c", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_03a": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Sportivo Racing Wheel",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Arnida"
+            }
+        },
+        "value":370,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_03a", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_04a": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Corsa Racing Wheel",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Arnida"
+            }
+        },
+        "value":400,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_04a", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_05a": {
+    "information":{
+        "authors":"BeamNG",
+        "name": {
+            "txt":"ui.vehicleconfig.information.name.BRAND Classico Steering Wheel",
+            "ctx":{
+                "brand1":"ui.vehicleconfig.brand.Legno"
+            }
+        },
+        "value":440,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_05a", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+"covet_steer_corse": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Corse Steering Wheel",
+        "value":400,
+    },
+
+    "slotType" : "covet_steer",
+
+    "props": [
+        ["func",     "mesh",      "idRef:", "idX:", "idY:", "baseRotation",            "rotation",            "translation", "min", "max", "offset", "multiplier"],
+        //steering wheel
+        ["steering", "steer_corse", "int_strw","dsh3","dsh1",        {"x":-90, "y":90, "z":90}, {"x":0, "y":0, "z":1}, {"x":0, "y":0, "z":0}, -1000, 1000, 0, 1, {"baseTranslation":{"x":0.0,"y":0.0, "z":0.0}}],
+    ],
+},
+}

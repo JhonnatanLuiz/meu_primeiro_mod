@@ -1,0 +1,38 @@
+{
+  "Config Type":"Custom",
+  "Configuration":"vehiclesData.covet.guineapig_covet.Configuration",
+  "Description":"vehiclesData.covet.guineapig_covet.Description",
+  "Drag Times":{},
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{},
+    "lateralAcceleration":{
+      "maxAcceleration":0.12561590608247
+    },
+    "performanceIndex":0,
+    "power":{
+      "propulsionPowerCombined":0
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":0,
+      "poweredWheelsRear":0
+    },
+    "transmissionStyle":{},
+    "vehicleClass":{
+      "description":"Economy/Utility",
+      "minPI":0,
+      "name":"D"
+    },
+    "weight":979.72772216797
+  },
+  "Population":1,
+  "Region":"northAmerica",
+  "defaultPaintName1":"White",
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

@@ -1,0 +1,171 @@
+{
+"covet_hub_R_3wheel": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Tractor Rear Hub",
+        "value":75,
+    },
+    "slotType" : "covet_hub_R_3wheel",
+    "slots2": [
+        ["name","allowTypes","denyTypes","default","description"],
+        ["covet_brake_R_3wheel", ["covet_brake_R_3wheel"], [], "covet_brake_R_3wheel", "Rear Brakes"],
+        //The case() is for backwards compatibility for old configs that use "trackwidth_R" variable.
+        //To change the base track width, edit the trackoffset_R offset in the expression.
+        ["wheel_R_3wheel", ["wheel_R_3wheel"], [], "tractor_wheel_35x10", "Rear Wheel", {"nodeMove":{"x":0.11, "y":1.51, "z":0.543}}],
+        ["covet_3wheel_hub_gears", ["covet_3wheel_hub_gears"], [], "covet_3wheel_hub_gears_254", "Planetary Gear Reduction"],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //brake discs
+        ["covet_hub_3wheel",                 ["wheel_R","wheelhub_R"],    [], {"pos":{"x":0.11, "y":1.51, "z":0.543}, "scale":{"x":1.0, "y":1.0,  "z":1.0},   "rot":{"x":0,   "y":0,  "z":0  }}],
+    ],
+},
+"covet_driveshaft_3wheel": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Driveline",
+        "value":450,
+    },
+    "slotType" : "covet_driveshaft_3wheel",
+    "slots2": [
+        ["name","allowTypes","denyTypes","default","description"],
+        ["covet_3wheel_finaldrive", ["covet_3wheel_finaldrive"], [], "covet_3wheel_finaldrive_425", "Rear Final Drive", {"coreSlot":true}],
+    ],
+
+    "powertrain" : [
+        ["type", "name", "inputName", "inputIndex"],
+        ["torsionReactor", "torsionReactorR", "transfercase", 1, {}],
+        ["shaft", "driveshaft", "torsionReactorR", 1, {"deformGroup":"driveshaft", "breakTriggerBeam":"driveshaft", "uiName":"Rear Driveshaft", "electricsName":"driveshaft", "friction":0.33, "dynamicFriction":0.00071}],
+        ["shaft", "driveshaft_2", "driveshaft", 1, {"deformGroup":"driveshaft_2", "breakTriggerBeam":"driveshaft_2", "uiName":"Rear Right Driveshaft", "electricsName":"driveshaft_2", "friction":0.33, "dynamicFriction":0.00071}],
+        ["shaft", "driveshaft_3", "driveshaft_2", 1, {"deformGroup":"driveshaft_3", "breakTriggerBeam":"driveshaft_3", "uiName":"Rear Rear Right Driveshaft", "electricsName":"driveshaft_3", "friction":0.33, "dynamicFriction":0.00071}],
+
+        ],
+    "torsionReactorR": {
+        "torqueReactionNodes:":["e2l","e2r","e3r"],
+    },
+    "props": [
+        ["func"      , "mesh"           , "idRef:", "idX:", "idY:", "baseRotation"        , "rotation"            , "translation"        , "min", "max", "offset", "multiplier",],
+        ["driveshaft", "covet_driveshaft_R_3wheel", "abox1r", "abox1l", "tra4",    {"x":-86.5, "y":0, "z":0}, {"x":0, "y":1, "z":0} , {"x":0, "y":0, "z":0}, -360, 360, 0, 1,{"breakGroup":"driveshaft","deformGroup":"driveshaft","optional":true}],
+        ["driveshaft_2", "covet_fr_driveshaft_3wheel", "abox1", "abox1r", "abox2",    {"x":-100, "y":-28, "z":-11}, {"x":0, "y":-1, "z":0} , {"x":0, "y":0, "z":0}, -360, 360, 0, 1,{"breakGroup":"driveshaft_2","deformGroup":"driveshaft_2","optional":true}],
+        ["driveshaft_3", "covet_slip_yoke_r_3wheel", "rh2rr", "rh3rr", "rh4rr",    {"x":90, "y":0, "z":0}, {"x":0, "y":1, "z":0} , {"x":0, "y":0, "z":0}, -360, 360, 0, 1,{"breakGroup":"driveshaft_3","deformGroup":"driveshaft_3","optional":true}],
+        ["driveshaft_3", "covet_r_driveshaft_3wheel", "abox2rr", "rh2rr", "rh3rr",    {"x":-96.9, "y":96.0, "z":9.3}, {"x":0, "y":1, "z":0} , {"x":0, "y":0, "z":0}, -360, 360, 0, 1,{"breakGroup":"driveshaft_3","deformGroup":"driveshaft_3","optional":true}],
+        ["driveshaft_3", "covet_r_slip_yoke_3wheel", "rh2rr", "rh3rr", "abox2rr",    {"x":-97.402, "y":-3.584, "z":-0.245}, {"x":0, "y":1, "z":0} , {"x":0, "y":0, "z":0}, -360, 360, 0, 1,{"breakGroup":"driveshaft_3","deformGroup":"driveshaft_3","optional":true}],
+        ["driveshaft_3", "covet_r_yoke_3wheel", "abox2l", "abox2r", "abox2rr",    {"x":106, "y":0, "z":0}, {"x":0, "y":1, "z":0} , {"x":0, "y":0, "z":0}, -360, 360, 0, 1,{"baseTranslationGlobal":{"x":-0.677, "y":0.689, "z":0.259},"breakGroup":"driveshaft_3","deformGroup":"driveshaft_3","optional":true}],
+    ],
+    "beams": [
+          ["id1:", "id2:"],
+          //driveshafts
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.04, "beamShortBound":0.03},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":1500,"beamStrength":3500},
+          {"beamLimitSpring":10001000,"beamLimitDamp":250},
+          ["abox1","tra4", {"name":"driveshaft","optional":true,"breakGroup":"driveshaft","deformGroup":"driveshaft"}],
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.03, "beamShortBound":0.02},
+          ["abox1rr","abox2", {"name":"driveshaft_2","optional":true,"breakGroup":"driveshaft_2","deformGroup":"driveshaft_2"}],
+          {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.06, "beamShortBound":0.04},
+          ["abox2rr","rh3rr", {"name":"driveshaft_3","optional":true,"breakGroup":"driveshaft_3","deformGroup":"driveshaft_3"}],
+          {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+},
+"covet_3wheel_hub_gears_race": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Race Adjustable Planetary Gear Reduction",
+        "value":750,
+    },
+
+    "slotType" : "covet_3wheel_hub_gears",
+
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+        ["$finaldrive_RR", "range", ":1", "Differentials", 3.54, 1.4, 4.5, "Rear hub gear reduction", "Torque multiplication ratio", {"subCategory":"Rear Hub", "stepDis":0.01}],
+    ],
+
+    "wheelhubR" : {
+        "gearRatio":"$finaldrive_RR",
+    },
+},
+"covet_3wheel_hub_gears_254": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"2.54:1 Planetary Gear Reduction",
+        "value":750,
+    },
+
+    "slotType" : "covet_3wheel_hub_gears",
+
+
+    "wheelhubR" : {
+        "gearRatio":2.54,
+    },
+},
+"covet_3wheel_finaldrive_race": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Race Adjustable Final Drive",
+        "value":750,
+    },
+
+    "slotType" : "covet_3wheel_finaldrive",
+
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+        ["$finaldrive_R", "range", ":1", "Differentials", 3.54, 2.0, 4.5, "Final Drive Gear Ratio", "Torque multiplication ratio", {"subCategory":"Rear", "stepDis":0.01}],
+    ],
+
+    "driveshaft_2" : {
+        "gearRatio":"$finaldrive_R",
+    },
+},
+"covet_3wheel_finaldrive_389": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"3.89:1 Final Drive",
+        "value":750,
+    },
+
+    "slotType" : "covet_3wheel_finaldrive",
+
+    "driveshaft_2" : {
+        "gearRatio":3.89,
+    },
+},
+"covet_3wheel_finaldrive_406": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"4.06:1 Final Drive",
+        "value":750,
+    },
+
+    "slotType" : "covet_3wheel_finaldrive",
+
+    "driveshaft_2" : {
+        "gearRatio":4.06,
+    },
+},
+"covet_3wheel_finaldrive_425": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"4.25:1 Final Drive",
+        "value":750,
+    },
+
+    "slotType" : "covet_3wheel_finaldrive",
+
+    "driveshaft_2" : {
+        "gearRatio":4.25,
+    },
+},
+"covet_3wheel_finaldrive_525": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"5.25:1 Final Drive",
+        "value":750,
+    },
+
+    "slotType" : "covet_3wheel_finaldrive",
+
+    "driveshaft_2" : {
+        "gearRatio":5.25,
+    },
+},
+}

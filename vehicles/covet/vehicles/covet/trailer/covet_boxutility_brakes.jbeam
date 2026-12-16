@@ -1,0 +1,207 @@
+{
+"covet_boxutility_brake_RR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Right Disc Brake",
+        "value":200,
+    },
+    "slotType" : "covet_boxutility_brake_RR",
+    "slots2": [
+        ["name",              "allowTypes", "denyTypes", "default",        "description"],
+        ["covet_brakepad_RR", ["brakepad"], [],          "brakepad_basic", "Rear Right Brake Pads", {"variables": {"$suffix":"RR","$vSide":"Right","$vEnd":"Rear"}}]],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["brake_disc_plain", ["wheel_RR","wheelhub_RR"], [], {"pos":{"x":"$=-$hubX+0.035", "y":"$hubY", "z":"$hubZ"},"scale":{"x":1.2, "y":0.7, "z":0.7},"rot":{"x":0, "y":0, "z":0},"materialOverride":[["disc_brake", "disc_brake_RR"]]}],
+    ],
+    "components": {
+      "whl": {
+        "RR": {
+          //for jbeam variables
+          "brkAddAxleWt":0,
+          //brake disc wheel
+          "hubRadius":0.1,
+          "wheelOffset":-0.05,
+          "hubWidth":0.05,
+          "numRays":12,
+          "hubNodeWeight":0.25,
+          "hubTreadBeamSpring":501000, "hubTreadBeamDamp":20,
+          "hubPeripheryBeamSpring":501000,"hubPeripheryBeamDamp":20,
+          "hubSideBeamSpring":501000,"hubSideBeamDamp":20,
+          "hubBeamDeform":45500, "hubBeamStrength":87500,
+          "hubNodeMaterial":"|NM_METAL","hubFrictionCoef":0.4,
+          //brake torque
+          "brakeTorque":"$=$brakestrength*400",
+          "brakeInputSplit":1,
+          "brakeSplitCoef":1,
+          "parkingTorque":400,
+          "brakeSpring":50,
+          //brake thermals
+          "enableBrakeThermals":true,
+          "brakeDiameter":0.20,
+          "brakeMass":3.0,
+          "brakeType":"disc",
+          "rotorMaterial":"steel",
+          "brakeVentingCoef":1.0,
+          //brake sounds
+          "squealCoefNatural": 0.0,
+          "squealCoefLowSpeed": 0.0,
+        },
+      },
+    },
+},
+"covet_boxutility_brake_RL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Left Disc Brake",
+        "value":200,
+    },
+    "slotType" : "covet_boxutility_brake_RL",
+    "slots2": [
+        ["name",              "allowTypes", "denyTypes", "default",        "description"],
+        ["covet_brakepad_RL", ["brakepad"], [],          "brakepad_basic", "Rear Left Brake Pads", {"variables": {"$suffix":"RL","$vSide":"Left","$vEnd":"Rear"}}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //brake discs
+        ["brake_disc_plain", ["wheel_RL","wheelhub_RL"], [], {"pos":{"x":"$=$hubX-0.035", "y":"$hubY", "z":"$hubZ"},"scale":{"x":1.2, "y":0.7, "z":0.7},"rot":{"x":180, "y":0, "z":0},"materialOverride":[["disc_brake", "disc_brake_RL"]]}],
+    ],
+    "components": {
+      "whl": {
+        "RL": {
+          //for jbeam variables
+          "brkAddAxleWt":0,
+          //brake disc wheel
+          "hubRadius":0.1,
+          "wheelOffset":-0.05,
+          "hubWidth":0.05,
+          "numRays":12,
+          "hubNodeWeight":0.25,
+          "hubTreadBeamSpring":501000, "hubTreadBeamDamp":20,
+          "hubPeripheryBeamSpring":501000,"hubPeripheryBeamDamp":20,
+          "hubSideBeamSpring":501000,"hubSideBeamDamp":20,
+          "hubBeamDeform":45500, "hubBeamStrength":87500,
+          "hubNodeMaterial":"|NM_METAL","hubFrictionCoef":0.4,
+          //brake torque
+          "brakeTorque":"$=$brakestrength*400",
+          "brakeInputSplit":1,
+          "brakeSplitCoef":1,
+          "parkingTorque":400,
+          "brakeSpring":50,
+          //brake thermals
+          "enableBrakeThermals":true,
+          "brakeDiameter":0.20,
+          "brakeMass":3.0,
+          "brakeType":"disc",
+          "rotorMaterial":"steel",
+          "brakeVentingCoef":1.0,
+          //brake sounds
+          "squealCoefNatural": 0.0,
+          "squealCoefLowSpeed": 0.0,
+        },
+      },
+    },
+},
+"covet_boxutility_brake_RRR": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Rear Right Disc Brake",
+        "value":200,
+    },
+    "slotType" : "covet_boxutility_brake_RRR",
+    "slots2": [
+        ["name",               "allowTypes", "denyTypes", "default",        "description"],
+        ["covet_brakepad_RRR", ["brakepad"], [],          "brakepad_basic", "Rear Rear Right Brake Pads", {"variables": {"$suffix":"RRR","$vSide":"Right","$vEnd":"Rear",}}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        ["brake_disc_plain", ["wheel_RRR","wheelhub_RRR"], [], {"pos":{"x":"$=-$hubX+0.035", "y":"$hubY", "z":"$hubZ"},"scale":{"x":1.2, "y":0.7, "z":0.7},"rot":{"x":0, "y":0, "z":0},"materialOverride":[["disc_brake", "disc_brake_RRR"]]}],
+    ],
+    "components": {
+      "whl": {
+        "RRR": {
+          //for jbeam variables
+          "brkAddAxleWt":0,
+          //brake disc wheel
+          "hubRadius":0.1,
+          "wheelOffset":-0.05,
+          "hubWidth":0.05,
+          "numRays":12,
+          "hubNodeWeight":0.25,
+          "hubTreadBeamSpring":501000, "hubTreadBeamDamp":20,
+          "hubPeripheryBeamSpring":501000,"hubPeripheryBeamDamp":20,
+          "hubSideBeamSpring":501000,"hubSideBeamDamp":20,
+          "hubBeamDeform":45500, "hubBeamStrength":87500,
+          "hubNodeMaterial":"|NM_METAL","hubFrictionCoef":0.4,
+          //brake torque
+          "brakeTorque":"$=$brakestrength*400",
+          "brakeInputSplit":1,
+          "brakeSplitCoef":1,
+          "parkingTorque":400,
+          "brakeSpring":50,
+          //brake thermals
+          "enableBrakeThermals":true,
+          "brakeDiameter":0.20,
+          "brakeMass":3.0,
+          "brakeType":"disc",
+          "rotorMaterial":"steel",
+          "brakeVentingCoef":1.0,
+          //brake sounds
+          "squealCoefNatural": 0.0,
+          "squealCoefLowSpeed": 0.0,
+        },
+      },
+    },
+},
+"covet_boxutility_brake_RRL": {
+    "information":{
+        "authors":"BeamNG",
+        "name":"Rear Rear Left Disc Brake",
+        "value":200,
+    },
+    "slotType" : "covet_boxutility_brake_RRL",
+    "slots2": [
+        ["name",               "allowTypes", "denyTypes", "default",        "description"],
+        ["covet_brakepad_RRL", ["brakepad"], [],          "brakepad_basic", "Rear Rear Left Brake Pads", {"variables": {"$suffix":"RRL","$vSide":"Left","$vEnd":"Rear",}}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        //brake discs
+        ["brake_disc_plain", ["wheel_RRL","wheelhub_RRL"], [], {"pos":{"x":"$=$hubX-0.035", "y":"$hubY", "z":"$hubZ"},"scale":{"x":1.2, "y":0.7, "z":0.7},"rot":{"x":0, "y":0, "z":0},"materialOverride":[["disc_brake", "disc_brake_RRL"]]}],
+    ],
+    "components": {
+      "whl": {
+        "RRL": {
+          //for jbeam variables
+          "brkAddAxleWt":0,
+          //brake disc wheel
+          "hubRadius":0.1,
+          "wheelOffset":-0.05,
+          "hubWidth":0.05,
+          "numRays":12,
+          "hubNodeWeight":0.25,
+          "hubTreadBeamSpring":501000, "hubTreadBeamDamp":20,
+          "hubPeripheryBeamSpring":501000,"hubPeripheryBeamDamp":20,
+          "hubSideBeamSpring":501000,"hubSideBeamDamp":20,
+          "hubBeamDeform":45500, "hubBeamStrength":87500,
+          "hubNodeMaterial":"|NM_METAL","hubFrictionCoef":0.4,
+          //brake torque
+          "brakeTorque":"$=$brakestrength*400",
+          "brakeInputSplit":1,
+          "brakeSplitCoef":1,
+          "parkingTorque":400,
+          "brakeSpring":50,
+          //brake thermals
+          "enableBrakeThermals":true,
+          "brakeDiameter":0.20,
+          "brakeMass":3.0,
+          "brakeType":"disc",
+          "rotorMaterial":"steel",
+          "brakeVentingCoef":1.0,
+          //brake sounds
+          "squealCoefNatural": 0.0,
+          "squealCoefLowSpeed": 0.0,
+        },
+      },
+    },
+},
+}

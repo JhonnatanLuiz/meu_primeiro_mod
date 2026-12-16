@@ -1,0 +1,78 @@
+{
+"covet_cargo_load_box_3M_trunk": {
+    "information":{
+            "authors":"BeamNG",
+            "name":"3x Cargo Load Box M",
+            "value":0,
+    },
+    "slotType" : "covet_trunk_load",
+    "slots2": [
+        ["name",                     "allowTypes",                 "denyTypes", "default",                  "description"],
+        ["cargo_load_box_M_trunk_A", ["cargo_load_box_M_trunk_A"], [],          "cargo_load_box_M_trunk_A", {"txt":"ui.vehicleconfig.generic.numberedSlotName","ctx":{"name":"ui.vehicleconfig.slot.description.Trunk Box","number":"A"}}, {"nodeMove":{"x":0.0, "y":1.27, "z":0.44}, "coreSlot":true}],
+        ["cargo_load_box_M_trunk_B", ["cargo_load_box_M_trunk_B"], [],          "cargo_load_box_M_trunk_B", {"txt":"ui.vehicleconfig.generic.numberedSlotName","ctx":{"name":"ui.vehicleconfig.slot.description.Trunk Box","number":"B"}}, {"nodeMove":{"x":0.0, "y":1.27, "z":0.69}, "coreSlot":true}],
+        ["cargo_load_box_M_trunk_C", ["cargo_load_box_M_trunk_C"], [],          "cargo_load_box_M_trunk_C", {"txt":"ui.vehicleconfig.generic.numberedSlotName","ctx":{"name":"ui.vehicleconfig.slot.description.Trunk Box","number":"C"}}, {"nodeMove":{"x":0.0, "y":1.55, "z":0.44}, "coreSlot":true}],
+    ],
+    "flexbodies": [
+        ["mesh", "[group]:", "nonFlexMaterials"],
+        {"deformGroup":"trunk_box_B__crate_Strap","deformMaterialBase":"woodplanks","deformMaterialDamaged":"invis"},
+        ["woodplanks_straps_boxutility_small", ["trunk_box_B", "covet_body"],[],{"pos":{"x":0.0, "y":1.27, "z":0.43}, "rot":{"x":0, "y":0, "z":0}, "scale":{"x":0.58, "y":0.45, "z":0.52}}],
+        {"deformGroup":"trunk_box_C__crate_Strap","deformMaterialBase":"woodplanks","deformMaterialDamaged":"invis"},
+        ["woodplanks_straps_boxutility_small", ["trunk_box_C", "covet_body"],[],{"pos":{"x":0.0, "y":1.55, "z":0.44}, "rot":{"x":0, "y":0, "z":0}, "scale":{"x":0.57, "y":0.45, "z":0.27}}],
+        {"deformGroup":""},
+    ],
+    "beams": [
+        ["id1:",          "id2:"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
+
+        {"beamSpring":1501000,"beamDamp":20},
+        {"beamDeform":10000,"beamStrength":8000},
+        {"breakGroup":"trunk_box_B__crate_Strap"}
+        {"deformGroup":"trunk_box_B__crate_Strap"}
+        ["trunk_box_A_5", "r3l"],
+        ["trunk_box_A_5", "rs1l"],
+        ["trunk_box_A_5", "r1l"],
+        ["trunk_box_A_1", "r3l"],
+        ["trunk_box_A_1", "rs1l"],
+        ["trunk_box_A_1", "r1l"],
+        ["trunk_box_A_6", "r3r"],
+        ["trunk_box_A_6", "rs1r"],
+        ["trunk_box_A_6", "r1r"],
+        ["trunk_box_A_0", "r1r"],
+        ["trunk_box_A_0", "rs1r"],
+        ["trunk_box_A_0", "r3r"],
+
+        ["trunk_box_B_5", "r3l"],
+        ["trunk_box_B_5", "rs1l"],
+        ["trunk_box_B_5", "r1l"],
+        ["trunk_box_B_1", "r3l"],
+        ["trunk_box_B_1", "rs1l"],
+        ["trunk_box_B_1", "r1l"],
+        ["trunk_box_B_6", "r3r"],
+        ["trunk_box_B_6", "rs1r"],
+        ["trunk_box_B_6", "r1r"],
+        ["trunk_box_B_0", "r1r"],
+        ["trunk_box_B_0", "rs1r"],
+        ["trunk_box_B_0", "r3r"],
+        //attach straps stack R
+        {"beamSpring":1501000,"beamDamp":20},
+        {"beamDeform":10000,"beamStrength":8000},
+        {"breakGroup":"trunk_box_C__crate_Strap"}
+        {"deformGroup":"trunk_box_C__crate_Strap"}
+        ["trunk_box_C_5", "r3l"],
+        ["trunk_box_C_5", "rs1l"],
+        ["trunk_box_C_5", "r1l"],
+        ["trunk_box_C_1", "r3l"],
+        ["trunk_box_C_1", "rs1l"],
+        ["trunk_box_C_1", "r1l"],
+        ["trunk_box_C_6", "r3r"],
+        ["trunk_box_C_6", "rs1r"],
+        ["trunk_box_C_6", "r1r"],
+        ["trunk_box_C_0", "r1r"],
+        ["trunk_box_C_0", "rs1r"],
+        ["trunk_box_C_0", "r3r"],
+        {"breakGroup":""}
+        {"deformGroup":""}
+    ],
+},
+
+}

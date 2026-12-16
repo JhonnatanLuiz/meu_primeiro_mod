@@ -1,0 +1,102 @@
+{
+  "0-100 km/h":5.1,
+  "0-100 mph":9.5,
+  "0-120 mph":21.5,
+  "0-200 km/h":13.9,
+  "0-300 km/h":54.9,
+  "0-60 mph":4.7,
+  "100-0 km/h":25.6,
+  "100-200 km/h":8.8,
+  "60-0 mph":78.3,
+  "60-100 mph":4.8,
+  "60-120 mph":15.1,
+  "BoundingBox":[
+    [
+      -0.67,
+      -1.85,
+      -0.202
+    ],
+    [
+      1.23,
+      2.07,
+      1.13
+    ]
+  ],
+  "Braking G":1.536,
+  "Config Type":"Race",
+  "Configuration":"vehiclesData.bx.track_M.Configuration",
+  "Description":"vehiclesData.covet.race.Description",
+  "Drag Times":{
+    "time_0_60":3.1005000472069,
+    "time_1000":9.8670001477003,
+    "time_1_4":11.750000175089,
+    "time_1_8":7.6005001142621,
+    "time_330":4.9835000745952,
+    "time_60":1.7665000259876,
+    "velAt_1_4":53.308769805551,
+    "velAt_1_8":42.161685834399
+  },
+  "Drivetrain":"FWD",
+  "Fuel Type":"Gasoline",
+  "Induction Type":"Turbo",
+  "InsuranceClass":"prestige",
+  "Off-Road Score":21,
+  "Performance Data":{
+    "fuelType":{
+      "fuelTank:gasoline":true
+    },
+    "inductionType":{
+      "turbocharger":true
+    },
+    "lateralAcceleration":{
+      "maxAcceleration":11.340850873804
+    },
+    "performanceIndex":83.743927648128,
+    "power":{
+      "propulsionPowerCombined":244399.01446074
+    },
+    "powertrainLayout":{
+      "poweredWheelsFront":2,
+      "poweredWheelsRear":0
+    },
+    "time_0_60":3.1005000472069,
+    "time_1000":9.8670001477003,
+    "time_1_4":11.750000175089,
+    "time_1_8":7.6005001142621,
+    "time_330":4.9835000745952,
+    "time_60":1.7665000259876,
+    "transmissionStyle":{
+      "manualGearbox":true
+    },
+    "vehicleClass":{
+      "description":"High Performance",
+      "minPI":66,
+      "name":"A"
+    },
+    "velAt_1_4":53.308769805551,
+    "velAt_1_8":42.161685834399,
+    "weight":1135.7817382812
+  },
+  "Population":20,
+  "Power":327,
+  "PowerPeakRPM":"7500 - 8500",
+  "Propulsion":"ICE",
+  "Top Speed":84.73199972605,
+  "Torque":315,
+  "TorquePeakRPM":"6250 - 7450",
+  "Transmission":"Manual",
+  "Value":60000,
+  "Weight":1056,
+  "Weight/Power":3.229357798165,
+  "defaultMultiPaintSetup":{
+    "name":"Race",
+    "paint1":"White",
+    "paint2":"Scarlet Red",
+    "paint3":"Charcoal"
+  },
+  "thumbnailConfig":{
+    "configCamEnabled":false,
+    "modelCamEnabled":false
+  },
+  "vehicleSelectorSubGroup":"vehiclesData.covet.3wheel.vehicleSelectorSubGroup"
+}

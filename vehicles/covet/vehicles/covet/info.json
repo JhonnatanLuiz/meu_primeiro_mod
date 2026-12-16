@@ -1,0 +1,37 @@
+{
+  "Author": "BeamNG",
+  "Body Style": "Hatchback",
+  "Brand": "Ibishu",
+  "Country": "Japan",
+  "Derby Class": "Sub-Compact Car",
+  "Description": "vehiclesData.covet.Description",
+  "Name": "vehiclesData.covet.Name",
+  "Region": "asiaPacific",
+  "Type": "Car",
+  "InsuranceClass": "dailyDriver",
+  "Years": {
+    "max": 1992,
+    "min": 1986
+  },
+  "defaultPaintName1": "Sea Blue",
+  "default_pc": "DXi_M",
+  "paints": {},
+  "multiPaintSetups": [],
+  "libraryPaints": [],
+  "paintCollections": ["covet_factory", "covet_custom"],
+  "thumbnailConfig":{
+    "cameraConfig":{
+      "posOffset":{
+        "x":-5.03532493,
+        "y":-4.567651276,
+        "z":0.8236441644
+      },
+      "rotOffset":{
+        "w":0.9053755357,
+        "x":0.02412992288,
+        "y":-0.009510321678,
+        "z":0.4238188765
+      }
+    }
+  }
+}
