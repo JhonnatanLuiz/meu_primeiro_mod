@@ -89,8 +89,8 @@
         "maxTorqueRating": 250,
         "maxOverTorqueDamage": 320,
 
-        //node beam interface (sintaxe corrigida: sem ':' dentro das aspas)
-        "torqueReactionNodes":["e1l","e2l","e4r"],
+        //node beam interface (sintaxe original BeamNG: dois-pontos dentro das aspas)
+        "torqueReactionNodes:":["e1l","e2l","e4r"],
         "waterDamage": {"[engineGroup]:":["engine_intake"]},
         "radiator": {"[engineGroup]:":["radiator"]},
         "engineBlock": {"[engineGroup]:":["engine_block"]},
