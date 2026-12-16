@@ -12,7 +12,7 @@ Adiciona um motor **1.5 SOHC I4 Stage 2 Tuned** para o Ibishu Covet, como uma no
 vehicles/covet/covet_engine_1.5_stage2.jbeam
 ```
 
-A pasta `vehicles/covet/vehicles/covet/` é a cópia de trabalho original do veículo, mantida para estudo, desmontagem e atualização de estruturas no Blender. O arquivo do mod pronto para instalação é o `covet_engine_1.5_stage2.jbeam` acima.
+Este repositório contém apenas o arquivo autoral do mod. A cópia de trabalho original do veículo, usada para estudo, desmontagem e atualização de estruturas no Blender, fica somente no computador do autor e não é versionada, pois contém assets originais do jogo.
 
 ## Como instalar
 
