@@ -265,7 +265,7 @@
           ["em2",  "e1l"],
           ["em2",  "e2l"],
           ["em2",  "e2r"],
-          {"deformGroup":""}
+          {"deformGroup":""},
           {"breakGroup":""},
 
           //radhose break
